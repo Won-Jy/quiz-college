@@ -1542,5 +1542,35 @@
       "pronom relatif",
       "pronom personnel leur"
     ]
+  },
+  {
+    "date": "2026-11-26",
+    "matiere": "francais",
+    "niveau": "6eme",
+    "chapitre": "L'imparfait et le passe simple",
+    "notions": [
+      "valeur de l'imparfait",
+      "terminaison imparfait",
+      "terminaison passé simple",
+      "passé simple irrégulier",
+      "valeur de l'imparfait",
+      "distinction imparfait passé simple",
+      "terminaison passé simple",
+      "passé simple irrégulier"
+    ],
+    "rattrapages": [
+      {
+        "date": "2026-09-07",
+        "id": 5
+      },
+      {
+        "date": "2026-09-07",
+        "id": 7
+      }
+    ],
+    "notions_renfort": [
+      "conjonction de coordination",
+      "pronom relatif"
+    ]
   }
 ]

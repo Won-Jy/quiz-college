@@ -1,0 +1,159 @@
+{
+  "date": "2026-11-26",
+  "matiere": "francais",
+  "matiere_affichee": "Français",
+  "niveau": "6eme",
+  "niveau_affiche": "6ème",
+  "chapitre": "L'imparfait et le passe simple",
+  "vacances": null,
+  "genere_le": "2026-11-26T23:55:15+01:00",
+  "questions": [
+    {
+      "question": "Dans un conte, quel temps sert surtout à décrire les lieux, les personnages et les habitudes ?",
+      "explication": "L'imparfait sert à décrire un décor ou une situation qui dure dans le temps, comme une photo du passé. Le passé simple, lui, raconte les actions qui font avancer l'histoire.",
+      "notion": "valeur de l'imparfait",
+      "type": "qcm",
+      "options": [
+        "Le futur",
+        "Le présent",
+        "Le passé simple",
+        "L'imparfait"
+      ],
+      "reponse": 3,
+      "id": 1
+    },
+    {
+      "question": "Quelle terminaison correspond à l'imparfait à la 3e personne du singulier (il/elle) ?",
+      "explication": "À l'imparfait, toutes les terminaisons à la 3e personne du singulier se finissent en -ait, quel que soit le groupe du verbe. Il mangeait, il finissait, il prenait.",
+      "notion": "terminaison imparfait",
+      "type": "qcm",
+      "options": [
+        "-ait",
+        "-ut",
+        "-it",
+        "-a"
+      ],
+      "reponse": 0,
+      "id": 2
+    },
+    {
+      "question": "Quelle est la terminaison du passé simple pour un verbe du 1er groupe à la 3e personne du singulier ?",
+      "explication": "Les verbes en -er prennent la terminaison -a au passé simple à la 3e personne du singulier : il mangea, elle sauta. Ne confonds pas avec le -ait de l'imparfait.",
+      "notion": "terminaison passé simple",
+      "type": "qcm",
+      "options": [
+        "-ait",
+        "-it",
+        "-ut",
+        "-a"
+      ],
+      "reponse": 3,
+      "id": 3
+    },
+    {
+      "question": "Comment conjugue-t-on le verbe \"avoir\" au passé simple à la 3e personne du singulier ?",
+      "explication": "Le verbe avoir est irrégulier au passé simple : il eut. Il ne faut pas le confondre avec l'imparfait (il avait) ni inventer des formes comme \"ayait\".",
+      "notion": "passé simple irrégulier",
+      "type": "qcm",
+      "options": [
+        "Il avait",
+        "Il ayait",
+        "Il eut",
+        "Il a eu"
+      ],
+      "reponse": 2,
+      "id": 4
+    },
+    {
+      "question": "Quelle phrase utilise correctement l'imparfait pour exprimer une habitude dans le passé ?",
+      "explication": "L'expression \"chaque matin\" indique une action répétée dans le passé, c'est pourquoi on utilise l'imparfait. Le passé simple conviendrait pour une action unique et soudaine.",
+      "notion": "valeur de l'imparfait",
+      "type": "qcm",
+      "options": [
+        "Chaque matin, le roi se promenait dans le jardin.",
+        "Le roi se promène dans le jardin.",
+        "Le roi se promenera dans le jardin.",
+        "Soudain, le roi se promena dans le jardin."
+      ],
+      "reponse": 0,
+      "id": 5
+    },
+    {
+      "question": "Dans la phrase \"Il pleuvait quand le loup surgit devant la maison\", quel temps exprime l'action brève et soudaine ?",
+      "explication": "\"Surgit\" est au passé simple : il exprime une action rapide qui interrompt la situation décrite par l'imparfait \"pleuvait\". C'est le principe du premier plan et de l'arrière-plan dans un récit.",
+      "notion": "distinction imparfait passé simple",
+      "type": "qcm",
+      "options": [
+        "Le présent",
+        "Le futur",
+        "Le passé simple",
+        "L'imparfait"
+      ],
+      "reponse": 2,
+      "id": 6
+    },
+    {
+      "question": "Quelle est la forme correcte du verbe \"finir\" à la 3e personne du singulier du passé simple ?",
+      "explication": "Les verbes du 2e groupe comme finir prennent la terminaison -it au passé simple : il finit. Attention à ne pas garder le radical \"finiss-\" de l'imparfait ou du présent.",
+      "notion": "terminaison passé simple",
+      "type": "qcm",
+      "options": [
+        "Il fine",
+        "Il finissa",
+        "Il finissait",
+        "Il finit"
+      ],
+      "reponse": 3,
+      "id": 7
+    },
+    {
+      "question": "Dans la phrase « Marie et Paul jouent ensemble », quelle est la classe grammaticale du mot « et » ?",
+      "explication": "« Et » relie deux noms de même fonction : c'est une conjonction de coordination, comme « mais, ou, donc, or, ni, car ». Une préposition introduit plutôt un complément (à, de, pour, avec...).",
+      "notion": "conjonction de coordination",
+      "type": "qcm",
+      "options": [
+        "Un adverbe",
+        "Un pronom",
+        "Une préposition",
+        "Une conjonction de coordination"
+      ],
+      "reponse": 3,
+      "etiquette": "Rattrapage · Français",
+      "rattrapage": {
+        "date": "2026-09-07",
+        "id": 5
+      },
+      "id": 8
+    },
+    {
+      "question": "Dans la phrase « Le livre que je lis est passionnant », quelle est la classe grammaticale du mot « que » ?",
+      "explication": "« Que » remplace « le livre » (c'est le COD de « lis ») et introduit une proposition relative : c'est un pronom relatif. La conjonction de subordination « que », elle, n'a pas de fonction et ne remplace rien (exemple : je crois que tu viens).",
+      "notion": "pronom relatif",
+      "type": "qcm",
+      "options": [
+        "Un pronom relatif",
+        "Un adverbe",
+        "Une conjonction de subordination",
+        "Un déterminant"
+      ],
+      "reponse": 0,
+      "etiquette": "Rattrapage · Français",
+      "rattrapage": {
+        "date": "2026-09-07",
+        "id": 7
+      },
+      "id": 9
+    },
+    {
+      "question": "Conjugue le verbe \"venir\" à la 3e personne du singulier du passé simple : \"Hier, le messager ... au château.\"",
+      "explication": "Venir est irrégulier au passé simple : il vint, comme tenir donne il tint. Ce sont des formes à mémoriser car elles ne suivent pas le modèle régulier des verbes en -er.",
+      "notion": "passé simple irrégulier",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "vint",
+        "il vint"
+      ],
+      "id": 10
+    }
+  ]
+}
