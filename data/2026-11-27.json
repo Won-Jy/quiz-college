@@ -1,0 +1,159 @@
+{
+  "date": "2026-11-27",
+  "matiere": "anglais",
+  "matiere_affichee": "Anglais",
+  "niveau": "6eme",
+  "niveau_affiche": "6ème",
+  "chapitre": "Can : capacite et permission",
+  "vacances": null,
+  "genere_le": "2026-11-27T23:38:06+01:00",
+  "questions": [
+    {
+      "question": "Choisis la forme correcte : \"She ___ swim very well.\"",
+      "explication": "Après un sujet, CAN reste toujours invariable : il ne prend jamais de -s, même à la 3e personne du singulier.",
+      "notion": "formation affirmative can",
+      "type": "qcm",
+      "options": [
+        "to can",
+        "is can",
+        "can",
+        "cans"
+      ],
+      "reponse": 2,
+      "id": 1
+    },
+    {
+      "question": "Complète : \"I ___ speak Chinese, it's too difficult for me.\"",
+      "explication": "Pour dire qu'on est incapable de faire quelque chose, on utilise can't (ou cannot), jamais don't can.",
+      "notion": "négation can",
+      "type": "qcm",
+      "options": [
+        "can't",
+        "don't can",
+        "no can",
+        "amn't"
+      ],
+      "reponse": 0,
+      "id": 2
+    },
+    {
+      "question": "Quelle est la forme interrogative correcte de \"You can drive.\" ?",
+      "explication": "Pour poser une question avec CAN, on inverse simplement le sujet et l'auxiliaire : Can + sujet + verbe. On n'ajoute jamais DO.",
+      "notion": "question avec can",
+      "type": "qcm",
+      "options": [
+        "You can drive?",
+        "Do you can drive?",
+        "Are you can drive?",
+        "Can you drive?"
+      ],
+      "reponse": 3,
+      "id": 3
+    },
+    {
+      "question": "Quelle phrase est correctement construite ?",
+      "explication": "Même avec he/she/it, CAN ne change jamais de forme : il n'y a pas de -s à la 3e personne du singulier.",
+      "notion": "can 3e personne",
+      "type": "qcm",
+      "options": [
+        "He can play the guitar.",
+        "He cans play the guitar.",
+        "He is can play the guitar.",
+        "He to can play the guitar."
+      ],
+      "reponse": 0,
+      "id": 4
+    },
+    {
+      "question": "Dans la phrase \"Can I open the window, please?\", que demande-t-on ?",
+      "explication": "Quand CAN est utilisé pour demander la permission de faire quelque chose, il n'exprime pas une capacité physique mais une autorisation.",
+      "notion": "sens permission can",
+      "type": "qcm",
+      "options": [
+        "la capacité",
+        "la permission",
+        "le souhait",
+        "l'obligation"
+      ],
+      "reponse": 1,
+      "id": 5
+    },
+    {
+      "question": "Quelle est la réponse courte correcte à \"Can you swim?\" si la réponse est oui ?",
+      "explication": "Dans une réponse courte à une question avec CAN, on reprend l'auxiliaire CAN, jamais DO ou BE.",
+      "notion": "réponse courte can",
+      "type": "qcm",
+      "options": [
+        "Yes, I am.",
+        "Yes, I do.",
+        "Yes, I can.",
+        "Yes, can."
+      ],
+      "reponse": 2,
+      "id": 6
+    },
+    {
+      "question": "Complète : \"My brother can ___ a bike.\"",
+      "explication": "Après CAN, le verbe reste toujours à la base verbale, sans TO et sans -s ni -ing.",
+      "notion": "verbe après can",
+      "type": "qcm",
+      "options": [
+        "riding",
+        "rides",
+        "to ride",
+        "ride"
+      ],
+      "reponse": 3,
+      "id": 7
+    },
+    {
+      "question": "Indique la classe grammaticale du mot en majuscules : « Donne-LEUR ce livre. »",
+      "explication": "Ici, « leur » remplace des personnes déjà citées (à eux) et reste invariable : c'est un pronom personnel. Attention à ne pas le confondre avec le déterminant possessif « leurs » qui, lui, accompagne un nom et prend un s au pluriel.",
+      "notion": "pronom personnel leur",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "pronom",
+        "pronom personnel",
+        "un pronom",
+        "un pronom personnel"
+      ],
+      "etiquette": "Rattrapage · Français",
+      "rattrapage": {
+        "date": "2026-09-07",
+        "id": 8
+      },
+      "id": 8
+    },
+    {
+      "question": "Calcule : 5 - 2,3",
+      "explication": "Écris 5 comme 5,0 pour aligner les virgules : tu empruntes une unité pour faire 10 dixièmes - 3 dixièmes = 7, puis 4-2=2 unités, donc 2,7. Un nombre entier a toujours des dixièmes égaux à zéro.",
+      "notion": "soustraction avec entier",
+      "type": "qcm",
+      "options": [
+        "2,3",
+        "3,7",
+        "2,7",
+        "4,7"
+      ],
+      "reponse": 2,
+      "etiquette": "Rattrapage · Mathématiques",
+      "rattrapage": {
+        "date": "2026-09-09",
+        "id": 6
+      },
+      "id": 9
+    },
+    {
+      "question": "Complète cette phrase avec CAN ou CAN'T selon le sens logique : \"Fish ___ fly.\"",
+      "explication": "Un poisson est incapable de voler, il faut donc utiliser la forme négative can't pour exprimer cette incapacité.",
+      "notion": "can/can't selon sens",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "can't",
+        "cant",
+        "cannot"
+      ],
+      "id": 10
+    }
+  ]
+}

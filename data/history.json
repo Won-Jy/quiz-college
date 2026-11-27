@@ -1572,5 +1572,35 @@
       "conjonction de coordination",
       "pronom relatif"
     ]
+  },
+  {
+    "date": "2026-11-27",
+    "matiere": "anglais",
+    "niveau": "6eme",
+    "chapitre": "Can : capacite et permission",
+    "notions": [
+      "formation affirmative can",
+      "négation can",
+      "question avec can",
+      "can 3e personne",
+      "sens permission can",
+      "réponse courte can",
+      "verbe après can",
+      "can/can't selon sens"
+    ],
+    "rattrapages": [
+      {
+        "date": "2026-09-07",
+        "id": 8
+      },
+      {
+        "date": "2026-09-09",
+        "id": 6
+      }
+    ],
+    "notions_renfort": [
+      "pronom personnel leur",
+      "soustraction avec entier"
+    ]
   }
 ]
