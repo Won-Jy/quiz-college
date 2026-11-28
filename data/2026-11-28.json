@@ -1,0 +1,158 @@
+{
+  "date": "2026-11-28",
+  "matiere": "histoire",
+  "matiere_affichee": "Histoire-Géographie",
+  "niveau": "6eme",
+  "niveau_affiche": "6ème",
+  "chapitre": "La Chine des Han",
+  "vacances": null,
+  "genere_le": "2026-11-28T22:39:48+01:00",
+  "questions": [
+    {
+      "question": "Qui est l'empereur qui unifie la Chine pour la première fois et donne son nom à cet empire ?",
+      "explication": "Qin Shi Huangdi unifie les royaumes chinois en un seul empire et prend le titre de premier empereur. Il meurt peu après et c'est la dynastie Han qui lui succède.",
+      "notion": "fondateur de l'empire",
+      "type": "qcm",
+      "options": [
+        "Han Gaozu",
+        "Han Wudi",
+        "Qin Shi Huangdi",
+        "Confucius"
+      ],
+      "reponse": 2,
+      "id": 1
+    },
+    {
+      "question": "Quel est le nom de la dynastie qui succède aux Qin et donne son nom à ce chapitre ?",
+      "explication": "La dynastie Han gouverne la Chine pendant plusieurs siècles après les Qin et agrandit considérablement l'empire. C'est elle que tu étudies dans ce chapitre.",
+      "notion": "dynastie Han",
+      "type": "qcm",
+      "options": [
+        "La dynastie Tang",
+        "La dynastie Ming",
+        "La dynastie Han",
+        "La dynastie Song"
+      ],
+      "reponse": 2,
+      "id": 2
+    },
+    {
+      "question": "Comment appelle-t-on l'empereur chinois, dont on pense qu'il tient son pouvoir directement du ciel ?",
+      "explication": "L'empereur chinois est appelé le Fils du Ciel car son pouvoir est considéré comme sacré. Attention à ne pas confondre avec les titres romains que tu as vus précédemment.",
+      "notion": "titre de l'empereur",
+      "type": "qcm",
+      "options": [
+        "Le Grand Pontife",
+        "Le Consul suprême",
+        "Le Fils du Ciel",
+        "Le Maître du Monde"
+      ],
+      "reponse": 2,
+      "id": 3
+    },
+    {
+      "question": "Quel philosophe chinois a inspiré les valeurs d'ordre et de respect des hiérarchies qui guident les fonctionnaires de l'empire ?",
+      "explication": "La pensée de Confucius insiste sur le respect de l'ordre social et des aînés. Elle sert de modèle pour former les fonctionnaires qui administrent l'empire.",
+      "notion": "pensée de Confucius",
+      "type": "qcm",
+      "options": [
+        "Bouddha",
+        "Lao-Tseu",
+        "Confucius",
+        "Zhuangzi"
+      ],
+      "reponse": 2,
+      "id": 4
+    },
+    {
+      "question": "Quel est le nom de la grande route commerciale qui relie l'empire chinois à l'Empire romain ?",
+      "explication": "La route de la Soie permet d'échanger des marchandises précieuses, notamment la soie chinoise, sur des milliers de kilomètres jusqu'à l'Empire romain.",
+      "notion": "route de la Soie",
+      "type": "qcm",
+      "options": [
+        "La route des Épices",
+        "La voie Appienne",
+        "La route de l'Ambre",
+        "La route de la Soie"
+      ],
+      "reponse": 3,
+      "id": 5
+    },
+    {
+      "question": "Quelle grande construction défensive protège le nord de l'empire chinois contre les invasions ?",
+      "explication": "La Grande Muraille est construite et renforcée pour empêcher les peuples du nord d'envahir l'empire chinois. Ne la confonds pas avec le limes, qui est une frontière fortifiée romaine.",
+      "notion": "Grande Muraille",
+      "type": "qcm",
+      "options": [
+        "Le Limes",
+        "Le Grand Canal",
+        "La Voie Royale",
+        "La Grande Muraille"
+      ],
+      "reponse": 3,
+      "id": 6
+    },
+    {
+      "question": "Pourquoi les marchands romains achetaient-ils de la soie chinoise à prix d'or ?",
+      "explication": "La fabrication de la soie était un secret jalousement gardé par les Chinois, ce qui rendait ce tissu rare et très recherché par les élites romaines.",
+      "notion": "commerce de la soie",
+      "type": "qcm",
+      "options": [
+        "Parce qu'un traité officiel les obligeait à en acheter",
+        "Parce que la laine était interdite dans l'Empire romain",
+        "Parce que c'était un tissu rare et précieux que seule la Chine savait produire",
+        "Parce que les Romains ne savaient pas du tout tisser de vêtements"
+      ],
+      "reponse": 2,
+      "id": 7
+    },
+    {
+      "question": "Un jouet coûte 12,50 euros. Tom paie avec un billet de 20 euros. Combien la caissière lui rend-elle ?",
+      "explication": "Il faut calculer 20 - 12,50 en écrivant 20 comme 20,00 pour aligner les virgules, ce qui donne 7,50 euros. Pense bien à emprunter sur les unités quand les dixièmes ou centièmes du haut sont plus petits.",
+      "notion": "problème monnaie",
+      "type": "qcm",
+      "options": [
+        "12,50 euros",
+        "8,50 euros",
+        "7,50 euros",
+        "7,00 euros"
+      ],
+      "reponse": 2,
+      "etiquette": "Rattrapage · Mathématiques",
+      "rattrapage": {
+        "date": "2026-09-09",
+        "id": 7
+      },
+      "id": 8
+    },
+    {
+      "question": "Léa achète un cahier à 2,35 euros et un stylo à 1,80 euros. Elle paie avec un billet de 10 euros. Quelle somme, en euros, lui rend-on ? (réponds uniquement par le nombre)",
+      "explication": "On additionne d'abord les achats : 2,35 + 1,80 = 4,15 euros, puis on soustrait ce total à 10 euros : 10 - 4,15 = 5,85 euros. Il faut bien enchaîner une addition puis une soustraction en alignant les virgules à chaque étape.",
+      "notion": "problème deux étapes",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "5,85",
+        "5.85"
+      ],
+      "etiquette": "Rattrapage · Mathématiques",
+      "rattrapage": {
+        "date": "2026-09-09",
+        "id": 8
+      },
+      "id": 9
+    },
+    {
+      "question": "Quel est le nom de la capitale de l'empire Han ?",
+      "explication": "Chang'an est la capitale de l'empire Han, une grande ville où siège le pouvoir impérial. C'est aussi le point de départ de la route de la Soie en Chine.",
+      "notion": "capitale de l'empire",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "chang'an",
+        "changan",
+        "chang-an",
+        "chang an"
+      ],
+      "id": 10
+    }
+  ]
+}

@@ -1602,5 +1602,35 @@
       "pronom personnel leur",
       "soustraction avec entier"
     ]
+  },
+  {
+    "date": "2026-11-28",
+    "matiere": "histoire",
+    "niveau": "6eme",
+    "chapitre": "La Chine des Han",
+    "notions": [
+      "fondateur de l'empire",
+      "dynastie Han",
+      "titre de l'empereur",
+      "pensée de Confucius",
+      "route de la Soie",
+      "Grande Muraille",
+      "commerce de la soie",
+      "capitale de l'empire"
+    ],
+    "rattrapages": [
+      {
+        "date": "2026-09-09",
+        "id": 7
+      },
+      {
+        "date": "2026-09-09",
+        "id": 8
+      }
+    ],
+    "notions_renfort": [
+      "problème monnaie",
+      "problème deux étapes"
+    ]
   }
 ]
