@@ -1632,5 +1632,35 @@
       "problème monnaie",
       "problème deux étapes"
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "matiere": "francais",
+    "niveau": "6eme",
+    "chapitre": "L'accord sujet-verbe",
+    "notions": [
+      "accord sujet singulier",
+      "accord sujet pluriel",
+      "accord avec sujet éloigné",
+      "accord sujets multiples",
+      "accord avec on",
+      "accord verbe sujet inversé",
+      "accord avec pronom relatif",
+      "accord avec sujet éloigné"
+    ],
+    "rattrapages": [
+      {
+        "date": "2026-09-07",
+        "id": 5
+      },
+      {
+        "date": "2026-09-07",
+        "id": 7
+      }
+    ],
+    "notions_renfort": [
+      "conjonction de coordination",
+      "pronom relatif"
+    ]
   }
 ]
