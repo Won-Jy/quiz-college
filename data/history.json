@@ -1662,5 +1662,35 @@
       "conjonction de coordination",
       "pronom relatif"
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "matiere": "anglais",
+    "niveau": "6eme",
+    "chapitre": "Les prepositions de lieu",
+    "notions": [
+      "préposition on",
+      "préposition in",
+      "préposition under",
+      "préposition between",
+      "préposition behind",
+      "préposition near",
+      "préposition next to",
+      "préposition in"
+    ],
+    "rattrapages": [
+      {
+        "date": "2026-09-07",
+        "id": 8
+      },
+      {
+        "date": "2026-09-09",
+        "id": 6
+      }
+    ],
+    "notions_renfort": [
+      "pronom personnel leur",
+      "soustraction avec entier"
+    ]
   }
 ]

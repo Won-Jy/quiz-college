@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-04",
+  "matiere": "anglais",
+  "matiere_affichee": "Anglais",
+  "niveau": "6eme",
+  "niveau_affiche": "6ème",
+  "chapitre": "Les prepositions de lieu",
+  "vacances": null,
+  "genere_le": "2026-12-04T22:56:26+01:00",
+  "questions": [
+    {
+      "question": "Complète : The pencil is ___ the table.",
+      "explication": "On utilise « on » quand un objet est posé sur une surface, comme un crayon sur une table.",
+      "notion": "préposition on",
+      "type": "qcm",
+      "options": [
+        "on",
+        "between",
+        "under",
+        "in"
+      ],
+      "reponse": 0,
+      "id": 1
+    },
+    {
+      "question": "Complète : The cat is ___ the box.",
+      "explication": "« In » s'emploie quand quelque chose est à l'intérieur d'un contenant, comme un chat dans une boîte.",
+      "notion": "préposition in",
+      "type": "qcm",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "next to"
+      ],
+      "reponse": 0,
+      "id": 2
+    },
+    {
+      "question": "Complète : The dog is ___ the table.",
+      "explication": "« Under » signifie « sous » : le chien se trouve en dessous de la table.",
+      "notion": "préposition under",
+      "type": "qcm",
+      "options": [
+        "in",
+        "behind",
+        "on",
+        "under"
+      ],
+      "reponse": 3,
+      "id": 3
+    },
+    {
+      "question": "Complète : The chair is ___ the door and the window.",
+      "explication": "« Between » veut dire « entre » et s'utilise quand un élément est situé au milieu de deux autres.",
+      "notion": "préposition between",
+      "type": "qcm",
+      "options": [
+        "between",
+        "next to",
+        "in front of",
+        "behind"
+      ],
+      "reponse": 0,
+      "id": 4
+    },
+    {
+      "question": "Complète : The car is ___ the house.",
+      "explication": "« Behind » signifie « derrière » : la voiture est placée à l'arrière de la maison.",
+      "notion": "préposition behind",
+      "type": "qcm",
+      "options": [
+        "under",
+        "in",
+        "in front of",
+        "behind"
+      ],
+      "reponse": 3,
+      "id": 5
+    },
+    {
+      "question": "Complète : The school is ___ my house.",
+      "explication": "« Near » veut dire « près de » : l'école est proche de la maison, pas loin.",
+      "notion": "préposition near",
+      "type": "qcm",
+      "options": [
+        "under",
+        "between",
+        "near",
+        "far"
+      ],
+      "reponse": 2,
+      "id": 6
+    },
+    {
+      "question": "Complète : My bag is ___ my chair.",
+      "explication": "« Next to » signifie « à côté de » : le sac est juste à côté de la chaise, pas dessous ni dedans.",
+      "notion": "préposition next to",
+      "type": "qcm",
+      "options": [
+        "under",
+        "between",
+        "in",
+        "next to"
+      ],
+      "reponse": 3,
+      "id": 7
+    },
+    {
+      "question": "Indique la classe grammaticale du mot en majuscules : « Donne-LEUR ce livre. »",
+      "explication": "Ici, « leur » remplace des personnes déjà citées (à eux) et reste invariable : c'est un pronom personnel. Attention à ne pas le confondre avec le déterminant possessif « leurs » qui, lui, accompagne un nom et prend un s au pluriel.",
+      "notion": "pronom personnel leur",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "pronom",
+        "pronom personnel",
+        "un pronom",
+        "un pronom personnel"
+      ],
+      "etiquette": "Rattrapage · Français",
+      "rattrapage": {
+        "date": "2026-09-07",
+        "id": 8
+      },
+      "id": 8
+    },
+    {
+      "question": "Calcule : 5 - 2,3",
+      "explication": "Écris 5 comme 5,0 pour aligner les virgules : tu empruntes une unité pour faire 10 dixièmes - 3 dixièmes = 7, puis 4-2=2 unités, donc 2,7. Un nombre entier a toujours des dixièmes égaux à zéro.",
+      "notion": "soustraction avec entier",
+      "type": "qcm",
+      "options": [
+        "4,7",
+        "3,7",
+        "2,7",
+        "2,3"
+      ],
+      "reponse": 2,
+      "etiquette": "Rattrapage · Mathématiques",
+      "rattrapage": {
+        "date": "2026-09-09",
+        "id": 6
+      },
+      "id": 9
+    },
+    {
+      "question": "Complète avec la préposition correcte : The keys are ___ the drawer.",
+      "explication": "On utilise « in » car les clés sont à l'intérieur du tiroir, comme un objet rangé dans un contenant.",
+      "notion": "préposition in",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "in"
+      ],
+      "id": 10
+    }
+  ]
+}
