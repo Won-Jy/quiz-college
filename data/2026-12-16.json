@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-16",
+  "matiere": "maths",
+  "matiere_affichee": "Mathématiques",
+  "niveau": "6eme",
+  "niveau_affiche": "6ème",
+  "chapitre": "La symetrie axiale",
+  "vacances": null,
+  "genere_le": "2026-12-16T23:09:13+01:00",
+  "questions": [
+    {
+      "question": "Combien d'axes de symétrie possède un carré ?",
+      "explication": "Un carré a 4 axes de symétrie : les deux diagonales et les deux médiatrices des côtés. Pense à le plier en deux dans plusieurs sens pour vérifier.",
+      "notion": "axes symétrie carré",
+      "type": "qcm",
+      "options": [
+        "0",
+        "4",
+        "1",
+        "2"
+      ],
+      "reponse": 1,
+      "id": 1
+    },
+    {
+      "question": "Combien d'axes de symétrie possède un rectangle qui n'est pas un carré ?",
+      "explication": "Un rectangle non carré n'a que 2 axes de symétrie : les médiatrices de ses côtés. Les diagonales ne sont pas des axes car elles ne partagent pas le rectangle en deux parties superposables.",
+      "notion": "axes symétrie rectangle",
+      "type": "qcm",
+      "options": [
+        "1",
+        "4",
+        "0",
+        "2"
+      ],
+      "reponse": 3,
+      "id": 2
+    },
+    {
+      "question": "Un segment [AB] mesure 5 cm. On trace son symétrique [A'B'] par rapport à une droite (d). Quelle est la longueur de [A'B'] ?",
+      "explication": "La symétrie axiale conserve les longueurs : le symétrique d'un segment a toujours la même longueur que le segment de départ, quelle que soit la position de l'axe.",
+      "notion": "conservation longueurs",
+      "type": "qcm",
+      "options": [
+        "5 cm",
+        "2,5 cm",
+        "Cela dépend de la position de (d)",
+        "10 cm"
+      ],
+      "reponse": 0,
+      "id": 3
+    },
+    {
+      "question": "Quelle est la définition de la médiatrice d'un segment [AB] ?",
+      "explication": "La médiatrice d'un segment est la droite perpendiculaire à ce segment en son milieu. Tous les points de la médiatrice sont à égale distance de A et de B.",
+      "notion": "définition médiatrice",
+      "type": "qcm",
+      "options": [
+        "La droite parallèle à [AB]",
+        "La droite qui passe par A et B",
+        "Le point milieu de [AB]",
+        "La droite perpendiculaire à [AB] passant par son milieu"
+      ],
+      "reponse": 3,
+      "id": 4
+    },
+    {
+      "question": "Un point M est situé sur l'axe de symétrie (d). Quel est son symétrique par rapport à (d) ?",
+      "explication": "Un point situé sur l'axe de symétrie est toujours son propre symétrique, car il est déjà à distance nulle de l'axe.",
+      "notion": "point sur axe",
+      "type": "qcm",
+      "options": [
+        "M lui-même",
+        "Un autre point situé sur (d)",
+        "Un point qui n'existe pas",
+        "Un point très éloigné de (d)"
+      ],
+      "reponse": 0,
+      "id": 5
+    },
+    {
+      "question": "Pour construire à la règle et à l'équerre le symétrique d'un point A par rapport à une droite (d), on trace...",
+      "explication": "Il faut tracer la perpendiculaire à l'axe passant par A, puis reporter sur cette perpendiculaire la même distance de l'autre côté de (d) pour trouver le symétrique.",
+      "notion": "construction symétrique point",
+      "type": "qcm",
+      "options": [
+        "n'importe quelle droite coupant (d)",
+        "le milieu du segment [A d]",
+        "la perpendiculaire à (d) passant par A, puis on reporte la même distance de l'autre côté",
+        "une droite parallèle à (d) passant par A"
+      ],
+      "reponse": 2,
+      "id": 6
+    },
+    {
+      "question": "ABC est un triangle isocèle en A. Quel est son axe de symétrie ?",
+      "explication": "Dans un triangle isocèle en A, l'axe de symétrie est la médiatrice de la base [BC], car elle passe aussi par le sommet A et partage le triangle en deux parties superposables.",
+      "notion": "axe symétrie triangle isocèle",
+      "type": "qcm",
+      "options": [
+        "La droite (AB)",
+        "La médiatrice de [BC]",
+        "La médiatrice de [AB]",
+        "La droite (BC)"
+      ],
+      "reponse": 1,
+      "id": 7
+    },
+    {
+      "question": "Dans la phrase « Marie et Paul jouent ensemble », quelle est la classe grammaticale du mot « et » ?",
+      "explication": "« Et » relie deux noms de même fonction : c'est une conjonction de coordination, comme « mais, ou, donc, or, ni, car ». Une préposition introduit plutôt un complément (à, de, pour, avec...).",
+      "notion": "conjonction de coordination",
+      "type": "qcm",
+      "options": [
+        "Un pronom",
+        "Une préposition",
+        "Une conjonction de coordination",
+        "Un adverbe"
+      ],
+      "reponse": 2,
+      "etiquette": "Rattrapage · Français",
+      "rattrapage": {
+        "date": "2026-09-07",
+        "id": 5
+      },
+      "id": 8
+    },
+    {
+      "question": "Dans la phrase « Le livre que je lis est passionnant », quelle est la classe grammaticale du mot « que » ?",
+      "explication": "« Que » remplace « le livre » (c'est le COD de « lis ») et introduit une proposition relative : c'est un pronom relatif. La conjonction de subordination « que », elle, n'a pas de fonction et ne remplace rien (exemple : je crois que tu viens).",
+      "notion": "pronom relatif",
+      "type": "qcm",
+      "options": [
+        "Un déterminant",
+        "Un pronom relatif",
+        "Une conjonction de subordination",
+        "Un adverbe"
+      ],
+      "reponse": 1,
+      "etiquette": "Rattrapage · Français",
+      "rattrapage": {
+        "date": "2026-09-07",
+        "id": 7
+      },
+      "id": 9
+    },
+    {
+      "question": "Un segment [AB] mesure 7,5 cm. On trace son symétrique [A'B'] par rapport à une droite (d). Quelle est la longueur de [A'B'] en cm ? Saisis uniquement le nombre.",
+      "explication": "La symétrie axiale conserve les longueurs, donc [A'B'] mesure exactement la même longueur que [AB], soit 7,5 cm.",
+      "notion": "conservation longueur décimale",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "7,5",
+        "7.5"
+      ],
+      "id": 10
+    }
+  ]
+}

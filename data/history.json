@@ -1722,5 +1722,35 @@
       "problème monnaie",
       "problème deux étapes"
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "matiere": "maths",
+    "niveau": "6eme",
+    "chapitre": "La symetrie axiale",
+    "notions": [
+      "axes symétrie carré",
+      "axes symétrie rectangle",
+      "conservation longueurs",
+      "définition médiatrice",
+      "point sur axe",
+      "construction symétrique point",
+      "axe symétrie triangle isocèle",
+      "conservation longueur décimale"
+    ],
+    "rattrapages": [
+      {
+        "date": "2026-09-07",
+        "id": 5
+      },
+      {
+        "date": "2026-09-07",
+        "id": 7
+      }
+    ],
+    "notions_renfort": [
+      "conjonction de coordination",
+      "pronom relatif"
+    ]
   }
 ]
