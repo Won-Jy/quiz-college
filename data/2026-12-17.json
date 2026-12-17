@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-17",
+  "matiere": "francais",
+  "matiere_affichee": "Français",
+  "niveau": "6eme",
+  "niveau_affiche": "6ème",
+  "chapitre": "L'accord du participe passe avec etre et avoir",
+  "vacances": null,
+  "genere_le": "2026-12-17T19:56:16+01:00",
+  "questions": [
+    {
+      "question": "Complète : Elle est ... très tôt ce matin. (partir)",
+      "explication": "Avec l'auxiliaire être, le participe passé s'accorde avec le sujet. Ici le sujet est « elle », donc féminin singulier : partie.",
+      "notion": "accord avec être",
+      "type": "qcm",
+      "options": [
+        "parties",
+        "parti",
+        "partis",
+        "partie"
+      ],
+      "reponse": 3,
+      "id": 1
+    },
+    {
+      "question": "Complète : Les garçons sont ... devant l'école. (arriver)",
+      "explication": "Le sujet « les garçons » est masculin pluriel, donc le participe passé employé avec être prend un s à la fin : arrivés.",
+      "notion": "accord avec être",
+      "type": "qcm",
+      "options": [
+        "arrivées",
+        "arrivé",
+        "arrivée",
+        "arrivés"
+      ],
+      "reponse": 3,
+      "id": 2
+    },
+    {
+      "question": "Complète : Elles ont ... des gâteaux au chocolat. (manger)",
+      "explication": "Avec l'auxiliaire avoir, le participe passé ne s'accorde jamais avec le sujet ; ici on ne regarde pas « elles », on écrit mangé.",
+      "notion": "accord avec avoir",
+      "type": "qcm",
+      "options": [
+        "mangés",
+        "mangé",
+        "mangées",
+        "mangée"
+      ],
+      "reponse": 1,
+      "id": 3
+    },
+    {
+      "question": "Pourquoi écrit-on « Les filles ont chanté » sans accorder le participe passé ?",
+      "explication": "Avec avoir, la règle de base est que le participe passé reste invariable face au sujet : il ne faut jamais l'accorder avec lui.",
+      "notion": "règle avoir",
+      "type": "qcm",
+      "options": [
+        "Parce qu'il n'y a pas de COD dans la phrase",
+        "Parce que « chanté » est un adjectif",
+        "Parce que le participe passé employé avec avoir ne s'accorde pas avec le sujet",
+        "Parce que le COD est placé avant le verbe"
+      ],
+      "reponse": 2,
+      "id": 4
+    },
+    {
+      "question": "Complète : Les pommes qu'il a ... sont très sucrées. (manger)",
+      "explication": "Avec avoir, le participe passé s'accorde quand le COD est placé avant le verbe : ici « que » reprend « les pommes », féminin pluriel, donc mangées.",
+      "notion": "accord avec avoir",
+      "type": "qcm",
+      "options": [
+        "mangé",
+        "mangés",
+        "mangée",
+        "mangées"
+      ],
+      "reponse": 3,
+      "id": 5
+    },
+    {
+      "question": "Dans quelle phrase le participe passé s'accorde-t-il avec le sujet ?",
+      "explication": "Seul l'auxiliaire être impose l'accord du participe passé avec le sujet ; dans les autres phrases, c'est avoir qui est utilisé, donc pas d'accord avec le sujet.",
+      "notion": "distinction auxiliaire",
+      "type": "qcm",
+      "options": [
+        "Marie est tombée dans l'escalier.",
+        "Marie a fini ses devoirs.",
+        "Marie a pris son sac.",
+        "Marie a vu ses amies."
+      ],
+      "reponse": 0,
+      "id": 6
+    },
+    {
+      "question": "Complète : La lettre que j'ai ... hier est sur la table. (écrire)",
+      "explication": "Le COD « la lettre » est placé avant le verbe avoir, donc le participe passé s'accorde avec lui : féminin singulier, écrite.",
+      "notion": "accord avec avoir",
+      "type": "qcm",
+      "options": [
+        "écrites",
+        "écrit",
+        "écrits",
+        "écrite"
+      ],
+      "reponse": 3,
+      "id": 7
+    },
+    {
+      "question": "Indique la classe grammaticale du mot en majuscules : « Donne-LEUR ce livre. »",
+      "explication": "Ici, « leur » remplace des personnes déjà citées (à eux) et reste invariable : c'est un pronom personnel. Attention à ne pas le confondre avec le déterminant possessif « leurs » qui, lui, accompagne un nom et prend un s au pluriel.",
+      "notion": "pronom personnel leur",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "pronom",
+        "pronom personnel",
+        "un pronom",
+        "un pronom personnel"
+      ],
+      "etiquette": "Rattrapage · Français",
+      "rattrapage": {
+        "date": "2026-09-07",
+        "id": 8
+      },
+      "id": 8
+    },
+    {
+      "question": "Calcule : 5 - 2,3",
+      "explication": "Écris 5 comme 5,0 pour aligner les virgules : tu empruntes une unité pour faire 10 dixièmes - 3 dixièmes = 7, puis 4-2=2 unités, donc 2,7. Un nombre entier a toujours des dixièmes égaux à zéro.",
+      "notion": "soustraction avec entier",
+      "type": "qcm",
+      "options": [
+        "4,7",
+        "3,7",
+        "2,7",
+        "2,3"
+      ],
+      "reponse": 2,
+      "etiquette": "Rattrapage · Mathématiques",
+      "rattrapage": {
+        "date": "2026-09-09",
+        "id": 6
+      },
+      "id": 9
+    },
+    {
+      "question": "Conjugue au passé composé avec le bon accord : Les filles ... (partir) tôt ce matin.",
+      "explication": "Partir se conjugue avec être, et le participe passé s'accorde avec le sujet « les filles », féminin pluriel : sont parties.",
+      "notion": "accord avec être",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "sont parties"
+      ],
+      "id": 10
+    }
+  ]
+}

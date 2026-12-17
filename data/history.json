@@ -1752,5 +1752,35 @@
       "conjonction de coordination",
       "pronom relatif"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "matiere": "francais",
+    "niveau": "6eme",
+    "chapitre": "L'accord du participe passe avec etre et avoir",
+    "notions": [
+      "accord avec être",
+      "accord avec être",
+      "accord avec avoir",
+      "règle avoir",
+      "accord avec avoir",
+      "distinction auxiliaire",
+      "accord avec avoir",
+      "accord avec être"
+    ],
+    "rattrapages": [
+      {
+        "date": "2026-09-07",
+        "id": 8
+      },
+      {
+        "date": "2026-09-09",
+        "id": 6
+      }
+    ],
+    "notions_renfort": [
+      "pronom personnel leur",
+      "soustraction avec entier"
+    ]
   }
 ]
