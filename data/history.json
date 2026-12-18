@@ -1782,5 +1782,35 @@
       "pronom personnel leur",
       "soustraction avec entier"
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "matiere": "anglais",
+    "niveau": "6eme",
+    "chapitre": "Les prepositions de temps : in, on, at",
+    "notions": [
+      "préposition jour",
+      "préposition mois",
+      "préposition heure",
+      "préposition moment journée",
+      "préposition année",
+      "exception night",
+      "préposition jour précis",
+      "préposition mois"
+    ],
+    "rattrapages": [
+      {
+        "date": "2026-09-10",
+        "id": 4
+      },
+      {
+        "date": "2026-09-11",
+        "id": 1
+      }
+    ],
+    "notions_renfort": [
+      "complément d'objet indirect",
+      "présent simple 3e personne"
+    ]
   }
 ]

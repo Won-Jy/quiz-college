@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-18",
+  "matiere": "anglais",
+  "matiere_affichee": "Anglais",
+  "niveau": "6eme",
+  "niveau_affiche": "6ème",
+  "chapitre": "Les prepositions de temps : in, on, at",
+  "vacances": null,
+  "genere_le": "2026-12-18T19:45:17+01:00",
+  "questions": [
+    {
+      "question": "Complète : I go to school ___ Monday.",
+      "explication": "On s'utilise devant les jours de la semaine. Pense à l'astuce : ON + jour, comme 'on Monday', 'on Friday'.",
+      "notion": "préposition jour",
+      "type": "qcm",
+      "options": [
+        "on",
+        "by",
+        "in",
+        "at"
+      ],
+      "reponse": 0,
+      "id": 1
+    },
+    {
+      "question": "Complète : My birthday is ___ June.",
+      "explication": "In s'utilise devant les mois de l'année. On dit 'in June', 'in December', jamais 'on June'.",
+      "notion": "préposition mois",
+      "type": "qcm",
+      "options": [
+        "for",
+        "at",
+        "in",
+        "on"
+      ],
+      "reponse": 2,
+      "id": 2
+    },
+    {
+      "question": "Complète : The film starts ___ 8 o'clock.",
+      "explication": "At s'utilise devant une heure précise. Retiens : AT + heure, comme 'at 8 o'clock', 'at noon'.",
+      "notion": "préposition heure",
+      "type": "qcm",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "to"
+      ],
+      "reponse": 0,
+      "id": 3
+    },
+    {
+      "question": "Complète : We play football ___ the morning.",
+      "explication": "In s'utilise pour les moments de la journée comme 'in the morning', 'in the afternoon', 'in the evening'. Attention, la nuit fait exception !",
+      "notion": "préposition moment journée",
+      "type": "qcm",
+      "options": [
+        "at",
+        "on",
+        "in",
+        "for"
+      ],
+      "reponse": 2,
+      "id": 4
+    },
+    {
+      "question": "Complète : I was born ___ 2012.",
+      "explication": "In s'utilise devant les années. On dit 'in 2012', 'in 1990', comme pour les mois.",
+      "notion": "préposition année",
+      "type": "qcm",
+      "options": [
+        "on",
+        "in",
+        "since",
+        "at"
+      ],
+      "reponse": 1,
+      "id": 5
+    },
+    {
+      "question": "Complète : She goes to bed ___ night.",
+      "explication": "Attention, 'night' est une exception : on dit 'at night' et non 'in the night' dans ce cas. C'est un cas à mémoriser par cœur.",
+      "notion": "exception night",
+      "type": "qcm",
+      "options": [
+        "on",
+        "for",
+        "at",
+        "in"
+      ],
+      "reponse": 2,
+      "id": 6
+    },
+    {
+      "question": "Complète : My English lesson is ___ Tuesday morning.",
+      "explication": "Quand on précise un jour avec un moment de la journée (comme 'Tuesday morning'), on utilise on, car c'est le jour qui l'emporte sur le moment.",
+      "notion": "préposition jour précis",
+      "type": "qcm",
+      "options": [
+        "in",
+        "at",
+        "with",
+        "on"
+      ],
+      "reponse": 3,
+      "id": 7
+    },
+    {
+      "question": "Dans la phrase « Le professeur parle à ses élèves. », quel est le COI ?",
+      "explication": "Le COI est introduit par une préposition comme « à » et répond à la question « à qui ? » : le professeur parle à qui ? à ses élèves. Il faut garder la préposition dans ta réponse.",
+      "notion": "complément d'objet indirect",
+      "type": "qcm",
+      "options": [
+        "Le professeur",
+        "à ses élèves",
+        "ses élèves",
+        "parle"
+      ],
+      "reponse": 1,
+      "etiquette": "Rattrapage · Français",
+      "rattrapage": {
+        "date": "2026-09-10",
+        "id": 4
+      },
+      "id": 8
+    },
+    {
+      "question": "Complète : She ___ football every Saturday.",
+      "explication": "Avec he/she/it au présent simple, on ajoute un -s à la fin du verbe. Ici le sujet est she, donc il faut plays.",
+      "notion": "présent simple 3e personne",
+      "type": "qcm",
+      "options": [
+        "plays",
+        "played",
+        "play",
+        "playing"
+      ],
+      "reponse": 0,
+      "etiquette": "Rattrapage · Anglais",
+      "rattrapage": {
+        "date": "2026-09-11",
+        "id": 1
+      },
+      "id": 9
+    },
+    {
+      "question": "Complète avec la bonne préposition : Christmas is ___ December.",
+      "explication": "In s'utilise devant les mois de l'année, même pour une fête comme Christmas. On dit 'in December'.",
+      "notion": "préposition mois",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "in"
+      ],
+      "id": 10
+    }
+  ]
+}
