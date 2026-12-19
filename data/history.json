@@ -1812,5 +1812,35 @@
       "complément d'objet indirect",
       "présent simple 3e personne"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "matiere": "histoire",
+    "niveau": "6eme",
+    "chapitre": "Geographie : habiter un espace de faible densite",
+    "notions": [
+      "définition densité",
+      "exemple espace faible densité",
+      "contrainte climatique",
+      "vocabulaire oasis",
+      "exemple désert froid",
+      "ressource économique",
+      "aménagement et attractivité",
+      "vocabulaire densité"
+    ],
+    "rattrapages": [
+      {
+        "date": "2026-09-11",
+        "id": 4
+      },
+      {
+        "date": "2026-09-12",
+        "id": 2
+      }
+    ],
+    "notions_renfort": [
+      "orthographe verbe -es",
+      "évolution de l'homme"
+    ]
   }
 ]

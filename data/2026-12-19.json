@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-19",
+  "matiere": "histoire",
+  "matiere_affichee": "Histoire-Géographie",
+  "niveau": "6eme",
+  "niveau_affiche": "6ème",
+  "chapitre": "Geographie : habiter un espace de faible densite",
+  "vacances": "Noel",
+  "genere_le": "2026-12-19T19:15:07+01:00",
+  "questions": [
+    {
+      "question": "Qu'est-ce qu'un espace de faible densité ?",
+      "explication": "Un espace de faible densité n'est pas forcément vide, mais il compte peu d'habitants par rapport à la surface occupée. C'est une question de proportion, pas d'absence totale de population.",
+      "notion": "définition densité",
+      "type": "qcm",
+      "options": [
+        "Un espace riche en ressources naturelles uniquement",
+        "Un espace totalement vide, sans aucun habitant",
+        "Un espace très urbanisé avec de nombreux immeubles",
+        "Un espace où vivent peu d'habitants au km²"
+      ],
+      "reponse": 3,
+      "id": 1
+    },
+    {
+      "question": "Lequel de ces espaces est un exemple d'espace de faible densité ?",
+      "explication": "Le Sahara est très peu peuplé à cause de l'aridité, contrairement à la vallée du Nil où l'eau permet au contraire une forte densité de population malgré le climat désertique.",
+      "notion": "exemple espace faible densité",
+      "type": "qcm",
+      "options": [
+        "Paris",
+        "Le désert du Sahara",
+        "La vallée du Nil",
+        "La ville de Tokyo"
+      ],
+      "reponse": 1,
+      "id": 2
+    },
+    {
+      "question": "Quelle est la principale contrainte naturelle qui limite le peuplement dans un désert chaud ?",
+      "explication": "Dans un désert chaud, l'aridité, c'est-à-dire le manque d'eau, empêche l'agriculture et rend la vie difficile, ce qui limite fortement l'installation humaine.",
+      "notion": "contrainte climatique",
+      "type": "qcm",
+      "options": [
+        "Les inondations fréquentes",
+        "L'altitude trop élevée",
+        "Le manque d'eau",
+        "Le froid extrême"
+      ],
+      "reponse": 2,
+      "id": 3
+    },
+    {
+      "question": "Comment appelle-t-on une zone verdoyante du désert où la présence d'eau permet aux hommes de s'installer ?",
+      "explication": "Une oasis se forme autour d'un point d'eau, ce qui permet de cultiver et de fixer une population dans un environnement désertique hostile.",
+      "notion": "vocabulaire oasis",
+      "type": "qcm",
+      "options": [
+        "Une toundra",
+        "Une steppe",
+        "Une savane",
+        "Une oasis"
+      ],
+      "reponse": 3,
+      "id": 4
+    },
+    {
+      "question": "Lequel de ces espaces est un exemple de désert froid de faible densité ?",
+      "explication": "La Sibérie est un espace de faible densité à cause du froid extrême, contrairement au Sahara qui est un désert chaud. Il faut bien distinguer les deux types de déserts.",
+      "notion": "exemple désert froid",
+      "type": "qcm",
+      "options": [
+        "La forêt des Landes",
+        "L'Amazonie",
+        "Le Sahara",
+        "La Sibérie"
+      ],
+      "reponse": 3,
+      "id": 5
+    },
+    {
+      "question": "Quelle ressource explique l'installation de populations dans certaines zones désertiques comme le Sahara ?",
+      "explication": "L'exploitation du pétrole attire des travailleurs et crée des villes dans des zones autrement très peu peuplées, comme dans certaines régions du Sahara.",
+      "notion": "ressource économique",
+      "type": "qcm",
+      "options": [
+        "Le pétrole",
+        "Le poisson",
+        "Le charbon",
+        "Le bois"
+      ],
+      "reponse": 0,
+      "id": 6
+    },
+    {
+      "question": "Pourquoi certains espaces de faible densité voient-ils leur population augmenter malgré des contraintes naturelles fortes ?",
+      "explication": "Les hommes aménagent ces espaces difficiles en exploitant des ressources précises, comme les mines, le pétrole ou le tourisme, ce qui permet d'y attirer des habitants malgré les contraintes naturelles.",
+      "notion": "aménagement et attractivité",
+      "type": "qcm",
+      "options": [
+        "Parce que ce sont des espaces protégés sans aucune activité",
+        "Parce que le climat y devient toujours plus agréable",
+        "Grâce à l'exploitation de ressources comme le tourisme ou les mines",
+        "Parce que les transports y sont devenus impossibles"
+      ],
+      "reponse": 2,
+      "id": 7
+    },
+    {
+      "question": "Complète : She ___ (watch) TV in the evening.",
+      "explication": "Les verbes qui se terminent par -ch, -sh, -ss, -x ou -o prennent -es à la 3e personne du singulier.",
+      "notion": "orthographe verbe -es",
+      "type": "qcm",
+      "options": [
+        "watchies",
+        "watch",
+        "watches",
+        "watchs"
+      ],
+      "reponse": 2,
+      "etiquette": "Rattrapage · Anglais",
+      "rattrapage": {
+        "date": "2026-09-11",
+        "id": 4
+      },
+      "id": 8
+    },
+    {
+      "question": "Quel est le nom de l'espèce humaine actuelle, apparue à la fin de la Préhistoire ?",
+      "explication": "Homo sapiens est notre espèce, celle qui existe encore aujourd'hui. Homo habilis et Homo erectus sont des espèces plus anciennes, et Néandertal a disparu il y a environ 30 000 ans.",
+      "notion": "évolution de l'homme",
+      "type": "qcm",
+      "options": [
+        "Homo sapiens",
+        "Homo habilis",
+        "Homo erectus",
+        "Néandertal"
+      ],
+      "reponse": 0,
+      "etiquette": "Rattrapage · Histoire-Géographie",
+      "rattrapage": {
+        "date": "2026-09-12",
+        "id": 2
+      },
+      "id": 9
+    },
+    {
+      "question": "Comment appelle-t-on, en un seul mot, le nombre d'habitants vivant sur un kilomètre carré ?",
+      "explication": "La densité de population mesure le nombre d'habitants par kilomètre carré ; elle permet de comparer les espaces densément ou faiblement peuplés.",
+      "notion": "vocabulaire densité",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "densité",
+        "la densité"
+      ],
+      "id": 10
+    }
+  ]
+}
