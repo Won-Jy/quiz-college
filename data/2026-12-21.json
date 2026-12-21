@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-21",
+  "matiere": "francais",
+  "matiere_affichee": "Français",
+  "niveau": "6eme",
+  "niveau_affiche": "6ème",
+  "chapitre": "Les homophones grammaticaux : a/a, et/est, on/ont, son/sont, ce/se",
+  "vacances": "Noel",
+  "genere_le": "2026-12-21T23:00:00+01:00",
+  "questions": [
+    {
+      "question": "Marine ___ une trottinette neuve.",
+      "explication": "Tu peux remplacer ce mot par « avait » : Marine avait une trottinette neuve. C'est donc le verbe avoir, qui s'écrit « a » sans accent.",
+      "notion": "homophone a/à",
+      "type": "qcm",
+      "options": [
+        "à",
+        "ah",
+        "as",
+        "a"
+      ],
+      "reponse": 3,
+      "id": 1
+    },
+    {
+      "question": "Le ciel ___ gris aujourd'hui.",
+      "explication": "Remplace le mot par « était » : le ciel était gris, la phrase garde son sens. C'est donc le verbe être, « est ».",
+      "notion": "homophone et/est",
+      "type": "qcm",
+      "options": [
+        "ets",
+        "es",
+        "est",
+        "et"
+      ],
+      "reponse": 2,
+      "id": 2
+    },
+    {
+      "question": "Les élèves ___ terminé leur exercice.",
+      "explication": "Remplace par « avaient » : les élèves avaient terminé. C'est le verbe avoir conjugué, « ont », et non le pronom « on ».",
+      "notion": "homophone on/ont",
+      "type": "qcm",
+      "options": [
+        "hon",
+        "ont",
+        "on",
+        "on'"
+      ],
+      "reponse": 1,
+      "id": 3
+    },
+    {
+      "question": "Les volets de la maison ___ fermés.",
+      "explication": "Remplace par « étaient » : les volets étaient fermés. C'est le verbe être, « sont », alors que « son » est un déterminant possessif devant un nom.",
+      "notion": "homophone son/sont",
+      "type": "qcm",
+      "options": [
+        "son",
+        "sont",
+        "sons",
+        "sonts"
+      ],
+      "reponse": 1,
+      "id": 4
+    },
+    {
+      "question": "___ livre appartient à mon frère.",
+      "explication": "« Ce » est ici un déterminant démonstratif placé juste devant le nom « livre ». « Se » s'utilise seulement devant un verbe pronominal.",
+      "notion": "homophone ce/se",
+      "type": "qcm",
+      "options": [
+        "C'est",
+        "Ce",
+        "Se",
+        "Ses"
+      ],
+      "reponse": 1,
+      "id": 5
+    },
+    {
+      "question": "Hier, Léo ___ offert un livre ___ sa sœur.",
+      "explication": "Le premier mot se remplace par « avait » (verbe avoir : il avait offert), le second introduit le destinataire et ne peut pas être remplacé par « avait », c'est donc la préposition « à ».",
+      "notion": "homophones a/à combinés",
+      "type": "qcm",
+      "options": [
+        "à / à",
+        "a / à",
+        "a / a",
+        "à / a"
+      ],
+      "reponse": 1,
+      "id": 6
+    },
+    {
+      "question": "Le matin, le chat ___ lave près de la fenêtre, puis ___ moment de calme lui plaît.",
+      "explication": "« Se lave » est un verbe pronominal (on peut dire « il se lave »), tandis que « ce moment » est un déterminant démonstratif suivi d'un nom.",
+      "notion": "homophones ce/se combinés",
+      "type": "qcm",
+      "options": [
+        "ce / se",
+        "ce / ce",
+        "se / se",
+        "se / ce"
+      ],
+      "reponse": 3,
+      "id": 7
+    },
+    {
+      "question": "Dans la phrase « Marie et Paul jouent ensemble », quelle est la classe grammaticale du mot « et » ?",
+      "explication": "« Et » relie deux noms de même fonction : c'est une conjonction de coordination, comme « mais, ou, donc, or, ni, car ». Une préposition introduit plutôt un complément (à, de, pour, avec...).",
+      "notion": "conjonction de coordination",
+      "type": "qcm",
+      "options": [
+        "Une conjonction de coordination",
+        "Une préposition",
+        "Un adverbe",
+        "Un pronom"
+      ],
+      "reponse": 0,
+      "etiquette": "Rattrapage · Français",
+      "rattrapage": {
+        "date": "2026-09-07",
+        "id": 5
+      },
+      "id": 8
+    },
+    {
+      "question": "Indique la classe grammaticale du mot en majuscules : « Donne-LEUR ce livre. »",
+      "explication": "Ici, « leur » remplace des personnes déjà citées (à eux) et reste invariable : c'est un pronom personnel. Attention à ne pas le confondre avec le déterminant possessif « leurs » qui, lui, accompagne un nom et prend un s au pluriel.",
+      "notion": "pronom personnel leur",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "pronom",
+        "pronom personnel",
+        "un pronom",
+        "un pronom personnel"
+      ],
+      "etiquette": "Rattrapage · Français",
+      "rattrapage": {
+        "date": "2026-09-07",
+        "id": 8
+      },
+      "id": 9
+    },
+    {
+      "question": "Complète la phrase avec le mot qui convient : Mes parents ___ allés au marché.",
+      "explication": "Remplace par « étaient » : mes parents étaient allés au marché. C'est donc le verbe être conjugué, « sont ».",
+      "notion": "homophone son/sont",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "sont"
+      ],
+      "id": 10
+    }
+  ]
+}

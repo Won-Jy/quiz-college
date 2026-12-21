@@ -1842,5 +1842,35 @@
       "orthographe verbe -es",
       "évolution de l'homme"
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "matiere": "francais",
+    "niveau": "6eme",
+    "chapitre": "Les homophones grammaticaux : a/a, et/est, on/ont, son/sont, ce/se",
+    "notions": [
+      "homophone a/à",
+      "homophone et/est",
+      "homophone on/ont",
+      "homophone son/sont",
+      "homophone ce/se",
+      "homophones a/à combinés",
+      "homophones ce/se combinés",
+      "homophone son/sont"
+    ],
+    "rattrapages": [
+      {
+        "date": "2026-09-07",
+        "id": 5
+      },
+      {
+        "date": "2026-09-07",
+        "id": 8
+      }
+    ],
+    "notions_renfort": [
+      "conjonction de coordination",
+      "pronom personnel leur"
+    ]
   }
 ]
