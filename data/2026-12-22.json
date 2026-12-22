@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-22",
+  "matiere": "anglais",
+  "matiere_affichee": "Anglais",
+  "niveau": "6eme",
+  "niveau_affiche": "6ème",
+  "chapitre": "Les nombres, l'heure et la date",
+  "vacances": "Noel",
+  "genere_le": "2026-12-22T21:20:29+01:00",
+  "questions": [
+    {
+      "question": "Comment écrit-on le nombre 13 en anglais ?",
+      "explication": "Les nombres de 13 à 19 se terminent par -teen : thirteen, fourteen, fifteen... Attention à ne pas confondre avec thirty (30) qui se termine en -ty.",
+      "notion": "nombres cardinaux 11-19",
+      "type": "qcm",
+      "options": [
+        "thirteenth",
+        "thirty",
+        "threeteen",
+        "thirteen"
+      ],
+      "reponse": 3,
+      "id": 1
+    },
+    {
+      "question": "Quel nombre vient juste après 'nineteen' ?",
+      "explication": "Après nineteen (19), on passe à la dizaine suivante : twenty (20). Ninety veut dire 90, ne confonds pas les finales -teen et -ty.",
+      "notion": "nombres cardinaux dizaines",
+      "type": "qcm",
+      "options": [
+        "twenty",
+        "ninety",
+        "twelve",
+        "nineteenth"
+      ],
+      "reponse": 0,
+      "id": 2
+    },
+    {
+      "question": "Complète la suite des jours : Monday, Tuesday, ___, Thursday",
+      "explication": "Le jour entre Tuesday et Thursday est Wednesday, avec cette orthographe particulière (on ne prononce pas tous les sons écrits). Il faut l'apprendre par cœur.",
+      "notion": "jours de la semaine",
+      "type": "qcm",
+      "options": [
+        "Wednesday",
+        "Weddnesday",
+        "Thirdday",
+        "Winsday"
+      ],
+      "reponse": 0,
+      "id": 3
+    },
+    {
+      "question": "Comment dit-on l'heure '3:00' en anglais ?",
+      "explication": "Pour une heure pile, on dit 'It's + nombre + o'clock'. On ne traduit pas littéralement 'heures' par 'hours' ici.",
+      "notion": "heure pile",
+      "type": "qcm",
+      "options": [
+        "It's o'clock three",
+        "It's three hours",
+        "It's three's clock",
+        "It's three o'clock"
+      ],
+      "reponse": 3,
+      "id": 4
+    },
+    {
+      "question": "Comment dit-on l'heure '6:30' en anglais ?",
+      "explication": "Pour la demi-heure, on dit 'half past' suivi de l'heure qui vient de passer, donc half past six pour 6h30. 'Half to' n'existe pas en anglais.",
+      "notion": "heure demie",
+      "type": "qcm",
+      "options": [
+        "It's half past six",
+        "It's half past seven",
+        "It's six half past",
+        "It's half to six"
+      ],
+      "reponse": 0,
+      "id": 5
+    },
+    {
+      "question": "Comment dit-on la date 'le 1er mai' en anglais ?",
+      "explication": "Pour les dates, on utilise le nombre ordinal (first, second, third...) suivi de 'of' puis le mois. On n'utilise jamais le nombre cardinal 'one' pour une date.",
+      "notion": "date avec ordinal",
+      "type": "qcm",
+      "options": [
+        "It's the first May",
+        "It's the first of May",
+        "It's May the one",
+        "It's the one of May"
+      ],
+      "reponse": 1,
+      "id": 6
+    },
+    {
+      "question": "Complète : I wake up ___ seven o'clock.",
+      "explication": "On utilise toujours 'at' devant une heure précise en anglais (at seven o'clock), alors que 'on' s'utilise pour les jours et 'in' pour les mois ou les années.",
+      "notion": "préposition heure",
+      "type": "qcm",
+      "options": [
+        "on",
+        "for",
+        "in",
+        "at"
+      ],
+      "reponse": 3,
+      "id": 7
+    },
+    {
+      "question": "Calcule : 5 - 2,3",
+      "explication": "Écris 5 comme 5,0 pour aligner les virgules : tu empruntes une unité pour faire 10 dixièmes - 3 dixièmes = 7, puis 4-2=2 unités, donc 2,7. Un nombre entier a toujours des dixièmes égaux à zéro.",
+      "notion": "soustraction avec entier",
+      "type": "qcm",
+      "options": [
+        "2,3",
+        "3,7",
+        "4,7",
+        "2,7"
+      ],
+      "reponse": 3,
+      "etiquette": "Rattrapage · Mathématiques",
+      "rattrapage": {
+        "date": "2026-09-09",
+        "id": 6
+      },
+      "id": 8
+    },
+    {
+      "question": "Un jouet coûte 12,50 euros. Tom paie avec un billet de 20 euros. Combien la caissière lui rend-elle ?",
+      "explication": "Il faut calculer 20 - 12,50 en écrivant 20 comme 20,00 pour aligner les virgules, ce qui donne 7,50 euros. Pense bien à emprunter sur les unités quand les dixièmes ou centièmes du haut sont plus petits.",
+      "notion": "problème monnaie",
+      "type": "qcm",
+      "options": [
+        "8,50 euros",
+        "12,50 euros",
+        "7,50 euros",
+        "7,00 euros"
+      ],
+      "reponse": 2,
+      "etiquette": "Rattrapage · Mathématiques",
+      "rattrapage": {
+        "date": "2026-09-09",
+        "id": 7
+      },
+      "id": 9
+    },
+    {
+      "question": "Écris le nombre ordinal correspondant à 'twelve' (12).",
+      "explication": "L'ordinal de twelve est twelfth : on garde la racine 'twelf-' et on ajoute '-th', avec une orthographe irrégulière à bien mémoriser.",
+      "notion": "nombre ordinal irrégulier",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "twelfth"
+      ],
+      "id": 10
+    }
+  ]
+}

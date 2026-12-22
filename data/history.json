@@ -1872,5 +1872,35 @@
       "conjonction de coordination",
       "pronom personnel leur"
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "matiere": "anglais",
+    "niveau": "6eme",
+    "chapitre": "Les nombres, l'heure et la date",
+    "notions": [
+      "nombres cardinaux 11-19",
+      "nombres cardinaux dizaines",
+      "jours de la semaine",
+      "heure pile",
+      "heure demie",
+      "date avec ordinal",
+      "préposition heure",
+      "nombre ordinal irrégulier"
+    ],
+    "rattrapages": [
+      {
+        "date": "2026-09-09",
+        "id": 6
+      },
+      {
+        "date": "2026-09-09",
+        "id": 7
+      }
+    ],
+    "notions_renfort": [
+      "soustraction avec entier",
+      "problème monnaie"
+    ]
   }
 ]
