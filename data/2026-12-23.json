@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-23",
+  "matiere": "maths",
+  "matiere_affichee": "Mathématiques",
+  "niveau": "6eme",
+  "niveau_affiche": "6ème",
+  "chapitre": "Droites paralleles et perpendiculaires",
+  "vacances": "Noel",
+  "genere_le": "2026-12-23T20:53:34+01:00",
+  "questions": [
+    {
+      "question": "Comment note-t-on que la droite (d1) est parallèle à la droite (d2) ?",
+      "explication": "Le symbole // signifie parallèle. Le symbole ⊥ sert pour les droites perpendiculaires, ne les confonds pas.",
+      "notion": "symbole parallélisme",
+      "type": "qcm",
+      "options": [
+        "(d1) ⊥ (d2)",
+        "(d1) ∈ (d2)",
+        "(d1) // (d2)",
+        "(d1) = (d2)"
+      ],
+      "reponse": 2,
+      "id": 1
+    },
+    {
+      "question": "Comment note-t-on que la droite (d1) est perpendiculaire à la droite (d2) ?",
+      "explication": "Le symbole ⊥ indique que deux droites forment un angle droit. Le symbole // est réservé aux droites parallèles.",
+      "notion": "symbole perpendicularité",
+      "type": "qcm",
+      "options": [
+        "(d1) ⊥ (d2)",
+        "(d1) ∥ (d2)",
+        "(d1) < (d2)",
+        "(d1) // (d2)"
+      ],
+      "reponse": 0,
+      "id": 2
+    },
+    {
+      "question": "Quel instrument utilise-t-on pour vérifier ou tracer deux droites perpendiculaires ?",
+      "explication": "L'équerre possède un angle droit qui permet de vérifier ou tracer des droites perpendiculaires. Le rapporteur sert à mesurer des angles quelconques.",
+      "notion": "instrument perpendicularité",
+      "type": "qcm",
+      "options": [
+        "Le rapporteur",
+        "La règle seule",
+        "Le compas",
+        "L'équerre"
+      ],
+      "reponse": 3,
+      "id": 3
+    },
+    {
+      "question": "Pour tracer une droite parallèle à une droite donnée, on utilise :",
+      "explication": "On fait glisser l'équerre le long de la règle pour garder le même écart entre les deux droites. La règle seule ne garantit pas le parallélisme.",
+      "notion": "tracé parallèle",
+      "type": "qcm",
+      "options": [
+        "Le rapporteur seul",
+        "La règle et l'équerre",
+        "Le compas seul",
+        "La règle seule"
+      ],
+      "reponse": 1,
+      "id": 4
+    },
+    {
+      "question": "Si (d1) est parallèle à (d2), et (d2) est parallèle à (d3), que peut-on dire de (d1) et (d3) ?",
+      "explication": "Deux droites parallèles à une même troisième droite sont parallèles entre elles. C'est une propriété à connaître par cœur.",
+      "notion": "transitivité parallélisme",
+      "type": "qcm",
+      "options": [
+        "Elles sont sécantes",
+        "Elles sont parallèles",
+        "Elles sont perpendiculaires",
+        "On ne peut rien dire"
+      ],
+      "reponse": 1,
+      "id": 5
+    },
+    {
+      "question": "Si (d1) est perpendiculaire à (d3), et (d2) est perpendiculaire à (d3), que peut-on dire de (d1) et (d2) ?",
+      "explication": "Deux droites perpendiculaires à une même troisième droite sont parallèles entre elles. Attention, ce n'est pas perpendiculaire comme on pourrait le croire.",
+      "notion": "propriété perpendiculaires",
+      "type": "qcm",
+      "options": [
+        "On ne peut rien dire",
+        "Elles sont perpendiculaires",
+        "Elles sont confondues",
+        "Elles sont parallèles"
+      ],
+      "reponse": 3,
+      "id": 6
+    },
+    {
+      "question": "Sur une figure, un petit carré dessiné à l'intersection de deux droites indique que ces droites sont :",
+      "explication": "Le petit carré est le codage habituel de l'angle droit, donc des droites perpendiculaires. Les flèches, elles, codent le parallélisme.",
+      "notion": "codage figure",
+      "type": "qcm",
+      "options": [
+        "Perpendiculaires",
+        "Parallèles",
+        "Confondues",
+        "Sécantes mais pas perpendiculaires"
+      ],
+      "reponse": 0,
+      "id": 7
+    },
+    {
+      "question": "Léa achète un cahier à 2,35 euros et un stylo à 1,80 euros. Elle paie avec un billet de 10 euros. Quelle somme, en euros, lui rend-on ? (réponds uniquement par le nombre)",
+      "explication": "On additionne d'abord les achats : 2,35 + 1,80 = 4,15 euros, puis on soustrait ce total à 10 euros : 10 - 4,15 = 5,85 euros. Il faut bien enchaîner une addition puis une soustraction en alignant les virgules à chaque étape.",
+      "notion": "problème deux étapes",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "5,85",
+        "5.85"
+      ],
+      "etiquette": "Rattrapage · Mathématiques",
+      "rattrapage": {
+        "date": "2026-09-09",
+        "id": 8
+      },
+      "id": 8
+    },
+    {
+      "question": "Complète : She ___ (watch) TV in the evening.",
+      "explication": "Les verbes qui se terminent par -ch, -sh, -ss, -x ou -o prennent -es à la 3e personne du singulier.",
+      "notion": "orthographe verbe -es",
+      "type": "qcm",
+      "options": [
+        "watchs",
+        "watch",
+        "watchies",
+        "watches"
+      ],
+      "reponse": 3,
+      "etiquette": "Rattrapage · Anglais",
+      "rattrapage": {
+        "date": "2026-09-11",
+        "id": 4
+      },
+      "id": 9
+    },
+    {
+      "question": "Dans un carré ABCD, le côté [AB] est perpendiculaire à deux autres côtés du carré. Combien de côtés sont perpendiculaires à [AB] ? Réponds uniquement par un nombre.",
+      "explication": "Dans un carré, chaque côté est perpendiculaire aux deux côtés qui le touchent, et parallèle au côté opposé. [AB] est donc perpendiculaire à [AD] et à [BC].",
+      "notion": "perpendicularité carré",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "2",
+        "deux"
+      ],
+      "id": 10
+    }
+  ]
+}

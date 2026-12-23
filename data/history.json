@@ -1902,5 +1902,35 @@
       "soustraction avec entier",
       "problème monnaie"
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "matiere": "maths",
+    "niveau": "6eme",
+    "chapitre": "Droites paralleles et perpendiculaires",
+    "notions": [
+      "symbole parallélisme",
+      "symbole perpendicularité",
+      "instrument perpendicularité",
+      "tracé parallèle",
+      "transitivité parallélisme",
+      "propriété perpendiculaires",
+      "codage figure",
+      "perpendicularité carré"
+    ],
+    "rattrapages": [
+      {
+        "date": "2026-09-09",
+        "id": 8
+      },
+      {
+        "date": "2026-09-11",
+        "id": 4
+      }
+    ],
+    "notions_renfort": [
+      "problème deux étapes",
+      "orthographe verbe -es"
+    ]
   }
 ]
