@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-24",
+  "matiere": "francais",
+  "matiere_affichee": "Français",
+  "niveau": "6eme",
+  "niveau_affiche": "6ème",
+  "chapitre": "Les determinants",
+  "vacances": "Noel",
+  "genere_le": "2026-12-24T20:54:28+01:00",
+  "questions": [
+    {
+      "question": "Dans la phrase « Le chat dort sur le tapis. », quel mot est un déterminant ?",
+      "explication": "Un déterminant se place devant un nom pour l'introduire dans la phrase. Ici « le » précède le nom « chat » et « tapis ».",
+      "notion": "identification du déterminant",
+      "type": "qcm",
+      "options": [
+        "dort",
+        "le",
+        "chat",
+        "tapis"
+      ],
+      "reponse": 1,
+      "id": 1
+    },
+    {
+      "question": "Quelle phrase contient un article indéfini ?",
+      "explication": "Les articles indéfinis sont un, une, des : ils désignent quelque chose de façon imprécise. Ici « une » introduit le nom « pomme » sans le préciser davantage.",
+      "notion": "article indéfini",
+      "type": "qcm",
+      "options": [
+        "Son frère arrive.",
+        "La maison est grande.",
+        "Ce livre est intéressant.",
+        "Il mange une pomme."
+      ],
+      "reponse": 3,
+      "id": 2
+    },
+    {
+      "question": "Dans la phrase « Il revient du marché. », quel est l'article contracté ?",
+      "explication": "Un article contracté fusionne une préposition et un article défini : « du » = de + le. Il fonctionne comme un déterminant devant le nom « marché ».",
+      "notion": "article contracté",
+      "type": "qcm",
+      "options": [
+        "du",
+        "Il",
+        "marché",
+        "revient"
+      ],
+      "reponse": 0,
+      "id": 3
+    },
+    {
+      "question": "Dans la phrase « Marie range son cahier. », quel est le déterminant possessif ?",
+      "explication": "Un déterminant possessif indique à qui appartient quelque chose. Ici « son » montre que le cahier appartient à Marie.",
+      "notion": "déterminant possessif",
+      "type": "qcm",
+      "options": [
+        "Marie",
+        "cahier",
+        "range",
+        "son"
+      ],
+      "reponse": 3,
+      "id": 4
+    },
+    {
+      "question": "Dans la phrase « Regarde cette fleur dans le jardin ! », quel est le déterminant démonstratif ?",
+      "explication": "Un déterminant démonstratif sert à montrer un objet précis : « cette » désigne la fleur que l'on montre du doigt.",
+      "notion": "déterminant démonstratif",
+      "type": "qcm",
+      "options": [
+        "jardin",
+        "Regarde",
+        "dans",
+        "cette"
+      ],
+      "reponse": 3,
+      "id": 5
+    },
+    {
+      "question": "Complète : « ... fleurs du jardin sont magnifiques. »",
+      "explication": "Le déterminant doit s'accorder en genre et en nombre avec le nom qu'il accompagne. « Fleurs » est féminin pluriel, donc on écrit « les ».",
+      "notion": "accord du déterminant",
+      "type": "qcm",
+      "options": [
+        "La",
+        "Les",
+        "Un",
+        "Le"
+      ],
+      "reponse": 1,
+      "id": 6
+    },
+    {
+      "question": "Complète : « Elle a oublié ... cahier chez elle. »",
+      "explication": "Il ne faut pas confondre « son » (déterminant possessif) et « sont » (verbe être) : ici un cahier appartient à elle, donc c'est « son ».",
+      "notion": "distinction son/sont",
+      "type": "qcm",
+      "options": [
+        "sont",
+        "ses",
+        "leur",
+        "son"
+      ],
+      "reponse": 3,
+      "id": 7
+    },
+    {
+      "question": "Dans la phrase « Marie et Paul jouent ensemble », quelle est la classe grammaticale du mot « et » ?",
+      "explication": "« Et » relie deux noms de même fonction : c'est une conjonction de coordination, comme « mais, ou, donc, or, ni, car ». Une préposition introduit plutôt un complément (à, de, pour, avec...).",
+      "notion": "conjonction de coordination",
+      "type": "qcm",
+      "options": [
+        "Une conjonction de coordination",
+        "Un adverbe",
+        "Un pronom",
+        "Une préposition"
+      ],
+      "reponse": 0,
+      "etiquette": "Rattrapage · Français",
+      "rattrapage": {
+        "date": "2026-09-07",
+        "id": 5
+      },
+      "id": 8
+    },
+    {
+      "question": "Indique la classe grammaticale du mot en majuscules : « Donne-LEUR ce livre. »",
+      "explication": "Ici, « leur » remplace des personnes déjà citées (à eux) et reste invariable : c'est un pronom personnel. Attention à ne pas le confondre avec le déterminant possessif « leurs » qui, lui, accompagne un nom et prend un s au pluriel.",
+      "notion": "pronom personnel leur",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "pronom",
+        "pronom personnel",
+        "un pronom",
+        "un pronom personnel"
+      ],
+      "etiquette": "Rattrapage · Français",
+      "rattrapage": {
+        "date": "2026-09-07",
+        "id": 8
+      },
+      "id": 9
+    },
+    {
+      "question": "Complète avec le déterminant possessif qui convient : « Les élèves ont oublié ... cahiers. »",
+      "explication": "Quand plusieurs possesseurs possèdent plusieurs objets, on utilise « leurs » avec un s, qui s'accorde au pluriel avec « cahiers ».",
+      "notion": "accord possessif pluriel",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "leurs"
+      ],
+      "id": 10
+    }
+  ]
+}

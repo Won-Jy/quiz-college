@@ -1932,5 +1932,35 @@
       "problème deux étapes",
       "orthographe verbe -es"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "matiere": "francais",
+    "niveau": "6eme",
+    "chapitre": "Les determinants",
+    "notions": [
+      "identification du déterminant",
+      "article indéfini",
+      "article contracté",
+      "déterminant possessif",
+      "déterminant démonstratif",
+      "accord du déterminant",
+      "distinction son/sont",
+      "accord possessif pluriel"
+    ],
+    "rattrapages": [
+      {
+        "date": "2026-09-07",
+        "id": 5
+      },
+      {
+        "date": "2026-09-07",
+        "id": 8
+      }
+    ],
+    "notions_renfort": [
+      "conjonction de coordination",
+      "pronom personnel leur"
+    ]
   }
 ]
