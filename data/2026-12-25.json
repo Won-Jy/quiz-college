@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-25",
+  "matiere": "anglais",
+  "matiere_affichee": "Anglais",
+  "niveau": "6eme",
+  "niveau_affiche": "6ème",
+  "chapitre": "Le pluriel des noms",
+  "vacances": "Noel",
+  "genere_le": "2026-12-25T20:43:11+01:00",
+  "questions": [
+    {
+      "question": "Choisis le pluriel de 'book'.",
+      "explication": "La règle générale pour former le pluriel en anglais est d'ajouter un simple -s à la fin du nom.",
+      "notion": "pluriel régulier -s",
+      "type": "qcm",
+      "options": [
+        "bookes",
+        "books",
+        "bookies",
+        "bookss"
+      ],
+      "reponse": 1,
+      "id": 1
+    },
+    {
+      "question": "Choisis le pluriel de 'watch'.",
+      "explication": "Quand un nom se termine par -ch, -sh, -ss, -x ou -z, on ajoute -es pour pouvoir le prononcer facilement.",
+      "notion": "pluriel en -es",
+      "type": "qcm",
+      "options": [
+        "watchs",
+        "watches",
+        "watchies",
+        "watchess"
+      ],
+      "reponse": 1,
+      "id": 2
+    },
+    {
+      "question": "Choisis le pluriel de 'city'.",
+      "explication": "Quand le nom se termine par -y précédé d'une consonne, le y se transforme en i et on ajoute -es.",
+      "notion": "pluriel -y en -ies",
+      "type": "qcm",
+      "options": [
+        "citys",
+        "cities",
+        "citties",
+        "cityes"
+      ],
+      "reponse": 1,
+      "id": 3
+    },
+    {
+      "question": "Choisis le pluriel de 'boy'.",
+      "explication": "Quand le -y est précédé d'une voyelle, on ne change rien : on ajoute simplement un -s.",
+      "notion": "pluriel -y après voyelle",
+      "type": "qcm",
+      "options": [
+        "boyes",
+        "boy",
+        "boies",
+        "boys"
+      ],
+      "reponse": 3,
+      "id": 4
+    },
+    {
+      "question": "Choisis le pluriel de 'child'.",
+      "explication": "Ce nom a un pluriel irrégulier à apprendre par cœur : child devient children, sans règle de terminaison.",
+      "notion": "pluriel irrégulier",
+      "type": "qcm",
+      "options": [
+        "childes",
+        "children",
+        "childies",
+        "childs"
+      ],
+      "reponse": 1,
+      "id": 5
+    },
+    {
+      "question": "Choisis le pluriel de 'foot'.",
+      "explication": "Foot est un autre nom irrégulier : la voyelle du mot change complètement, foot devient feet.",
+      "notion": "pluriel irrégulier",
+      "type": "qcm",
+      "options": [
+        "foots",
+        "feet",
+        "feets",
+        "footes"
+      ],
+      "reponse": 1,
+      "id": 6
+    },
+    {
+      "question": "Choisis le pluriel de 'sheep'.",
+      "explication": "Certains noms d'animaux comme sheep ne changent pas du tout au pluriel : la forme est identique au singulier.",
+      "notion": "pluriel invariable",
+      "type": "qcm",
+      "options": [
+        "sheepies",
+        "sheep",
+        "sheeps",
+        "sheepes"
+      ],
+      "reponse": 1,
+      "id": 7
+    },
+    {
+      "question": "Calcule : 5 - 2,3",
+      "explication": "Écris 5 comme 5,0 pour aligner les virgules : tu empruntes une unité pour faire 10 dixièmes - 3 dixièmes = 7, puis 4-2=2 unités, donc 2,7. Un nombre entier a toujours des dixièmes égaux à zéro.",
+      "notion": "soustraction avec entier",
+      "type": "qcm",
+      "options": [
+        "4,7",
+        "2,3",
+        "3,7",
+        "2,7"
+      ],
+      "reponse": 3,
+      "etiquette": "Rattrapage · Mathématiques",
+      "rattrapage": {
+        "date": "2026-09-09",
+        "id": 6
+      },
+      "id": 8
+    },
+    {
+      "question": "Un jouet coûte 12,50 euros. Tom paie avec un billet de 20 euros. Combien la caissière lui rend-elle ?",
+      "explication": "Il faut calculer 20 - 12,50 en écrivant 20 comme 20,00 pour aligner les virgules, ce qui donne 7,50 euros. Pense bien à emprunter sur les unités quand les dixièmes ou centièmes du haut sont plus petits.",
+      "notion": "problème monnaie",
+      "type": "qcm",
+      "options": [
+        "8,50 euros",
+        "12,50 euros",
+        "7,50 euros",
+        "7,00 euros"
+      ],
+      "reponse": 2,
+      "etiquette": "Rattrapage · Mathématiques",
+      "rattrapage": {
+        "date": "2026-09-09",
+        "id": 7
+      },
+      "id": 9
+    },
+    {
+      "question": "Écris le pluriel de 'knife'.",
+      "explication": "Quand un nom se termine par -fe, on remplace souvent -fe par -ves pour former le pluriel : knife devient knives.",
+      "notion": "pluriel -f en -ves",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "knives"
+      ],
+      "id": 10
+    }
+  ]
+}

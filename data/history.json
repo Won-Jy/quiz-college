@@ -1962,5 +1962,35 @@
       "conjonction de coordination",
       "pronom personnel leur"
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "matiere": "anglais",
+    "niveau": "6eme",
+    "chapitre": "Le pluriel des noms",
+    "notions": [
+      "pluriel régulier -s",
+      "pluriel en -es",
+      "pluriel -y en -ies",
+      "pluriel -y après voyelle",
+      "pluriel irrégulier",
+      "pluriel irrégulier",
+      "pluriel invariable",
+      "pluriel -f en -ves"
+    ],
+    "rattrapages": [
+      {
+        "date": "2026-09-09",
+        "id": 6
+      },
+      {
+        "date": "2026-09-09",
+        "id": 7
+      }
+    ],
+    "notions_renfort": [
+      "soustraction avec entier",
+      "problème monnaie"
+    ]
   }
 ]
