@@ -1992,5 +1992,35 @@
       "soustraction avec entier",
       "problème monnaie"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "matiere": "histoire",
+    "niveau": "6eme",
+    "chapitre": "Geographie : habiter les littoraux",
+    "notions": [
+      "définition littoral",
+      "attractivité littoraux",
+      "exemple littoral touristique",
+      "aménagement portuaire",
+      "risque littoral",
+      "protection littorale",
+      "conflits d'usage",
+      "érosion côtière"
+    ],
+    "rattrapages": [
+      {
+        "date": "2026-09-09",
+        "id": 8
+      },
+      {
+        "date": "2026-09-11",
+        "id": 4
+      }
+    ],
+    "notions_renfort": [
+      "problème deux étapes",
+      "orthographe verbe -es"
+    ]
   }
 ]

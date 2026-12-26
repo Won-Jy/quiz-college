@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-26",
+  "matiere": "histoire",
+  "matiere_affichee": "Histoire-Géographie",
+  "niveau": "6eme",
+  "niveau_affiche": "6ème",
+  "chapitre": "Geographie : habiter les littoraux",
+  "vacances": "Noel",
+  "genere_le": "2026-12-26T19:45:46+01:00",
+  "questions": [
+    {
+      "question": "Qu'est-ce qu'un littoral ?",
+      "explication": "Retiens bien cette définition de base : le littoral est la zone où la terre et la mer se rencontrent. C'est le mot clé de tout le chapitre.",
+      "notion": "définition littoral",
+      "type": "qcm",
+      "options": [
+        "Une chaîne de montagnes élevée",
+        "Une zone de contact entre la terre et la mer",
+        "Un fleuve qui traverse un pays",
+        "Une ville construite loin de la mer"
+      ],
+      "reponse": 1,
+      "id": 1
+    },
+    {
+      "question": "Pourquoi les littoraux sont-ils des espaces très peuplés dans le monde ?",
+      "explication": "Les littoraux attirent les hommes car ils permettent de nombreuses activités : pêche, tourisme, commerce maritime, industrie portuaire. C'est cette diversité qui explique la forte concentration de population.",
+      "notion": "attractivité littoraux",
+      "type": "qcm",
+      "options": [
+        "Parce que le climat y est toujours froid et agréable",
+        "Parce que les terrains y sont toujours moins chers qu'ailleurs",
+        "Parce qu'ils offrent des activités économiques variées (tourisme, pêche, commerce)",
+        "Parce que les montagnes empêchent d'habiter à l'intérieur des terres"
+      ],
+      "reponse": 2,
+      "id": 2
+    },
+    {
+      "question": "Lequel de ces littoraux est un exemple célèbre de tourisme balnéaire ?",
+      "explication": "Copacabana est une plage très connue qui attire chaque année des millions de touristes, c'est un exemple typique de littoral touristique étudié en classe.",
+      "notion": "exemple littoral touristique",
+      "type": "qcm",
+      "options": [
+        "La forêt amazonienne",
+        "Le désert du Sahara",
+        "Copacabana au Brésil",
+        "Le plateau tibétain"
+      ],
+      "reponse": 2,
+      "id": 3
+    },
+    {
+      "question": "Quel équipement est construit sur le littoral pour permettre le commerce maritime ?",
+      "explication": "Le port est l'aménagement essentiel du littoral : il permet de charger et décharger les marchandises transportées par bateau. Attention à ne pas le confondre avec l'aéroport qui sert au transport aérien.",
+      "notion": "aménagement portuaire",
+      "type": "qcm",
+      "options": [
+        "Un port",
+        "Un barrage hydroélectrique",
+        "Un aéroport",
+        "Une gare ferroviaire"
+      ],
+      "reponse": 0,
+      "id": 4
+    },
+    {
+      "question": "Quel est un risque naturel qui menace particulièrement les littoraux ?",
+      "explication": "La submersion marine, c'est-à-dire l'envahissement des terres par la mer lors de tempêtes, est un risque majeur sur les littoraux. Les avalanches concernent plutôt les zones de montagne.",
+      "notion": "risque littoral",
+      "type": "qcm",
+      "options": [
+        "La sécheresse prolongée",
+        "Les avalanches de neige",
+        "La submersion marine",
+        "Les tremblements de terre uniquement en montagne"
+      ],
+      "reponse": 2,
+      "id": 5
+    },
+    {
+      "question": "Pour protéger les habitations contre la montée des eaux, les hommes construisent souvent...",
+      "explication": "Les digues sont des murs construits le long de la côte pour empêcher la mer d'envahir les terres habitées. C'est un aménagement typique des littoraux à risque.",
+      "notion": "protection littorale",
+      "type": "qcm",
+      "options": [
+        "Des tunnels routiers",
+        "Des digues",
+        "Des canaux d'irrigation agricole",
+        "Des barrages hydroélectriques"
+      ],
+      "reponse": 1,
+      "id": 6
+    },
+    {
+      "question": "Pourquoi dit-on que les littoraux sont des espaces où les usages entrent parfois en conflit ?",
+      "explication": "Sur un espace littoral restreint, plusieurs activités veulent s'installer en même temps : plages pour les touristes, ports pour le commerce, zones de pêche. Cette concurrence pour un même espace crée des tensions entre les différents usages.",
+      "notion": "conflits d'usage",
+      "type": "qcm",
+      "options": [
+        "Parce que le tourisme, la pêche et l'industrie se partagent un espace limité",
+        "Parce que la construction y est totalement interdite",
+        "Parce que les habitants refusent de payer des impôts locaux",
+        "Parce qu'il n'y a jamais assez d'eau potable disponible"
+      ],
+      "reponse": 0,
+      "id": 7
+    },
+    {
+      "question": "Léa achète un cahier à 2,35 euros et un stylo à 1,80 euros. Elle paie avec un billet de 10 euros. Quelle somme, en euros, lui rend-on ? (réponds uniquement par le nombre)",
+      "explication": "On additionne d'abord les achats : 2,35 + 1,80 = 4,15 euros, puis on soustrait ce total à 10 euros : 10 - 4,15 = 5,85 euros. Il faut bien enchaîner une addition puis une soustraction en alignant les virgules à chaque étape.",
+      "notion": "problème deux étapes",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "5,85",
+        "5.85"
+      ],
+      "etiquette": "Rattrapage · Mathématiques",
+      "rattrapage": {
+        "date": "2026-09-09",
+        "id": 8
+      },
+      "id": 8
+    },
+    {
+      "question": "Complète : She ___ (watch) TV in the evening.",
+      "explication": "Les verbes qui se terminent par -ch, -sh, -ss, -x ou -o prennent -es à la 3e personne du singulier.",
+      "notion": "orthographe verbe -es",
+      "type": "qcm",
+      "options": [
+        "watchs",
+        "watch",
+        "watchies",
+        "watches"
+      ],
+      "reponse": 3,
+      "etiquette": "Rattrapage · Anglais",
+      "rattrapage": {
+        "date": "2026-09-11",
+        "id": 4
+      },
+      "id": 9
+    },
+    {
+      "question": "Comment appelle-t-on le phénomène qui fait reculer le trait de côte sous l'action de la mer ?",
+      "explication": "L'érosion correspond au recul progressif de la côte, causé par les vagues et les tempêtes qui grignotent la terre. C'est un phénomène que les hommes cherchent à limiter grâce aux digues.",
+      "notion": "érosion côtière",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "érosion",
+        "l'érosion",
+        "l'érosion côtière",
+        "erosion"
+      ],
+      "id": 10
+    }
+  ]
+}
