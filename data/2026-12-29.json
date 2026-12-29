@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-29",
+  "matiere": "anglais",
+  "matiere_affichee": "Anglais",
+  "niveau": "6eme",
+  "niveau_affiche": "6ème",
+  "chapitre": "Les adjectifs et l'ordre des mots",
+  "vacances": "Noel",
+  "genere_le": "2026-12-29T22:08:53+01:00",
+  "questions": [
+    {
+      "question": "Comment traduit-on « une petite maison » en anglais ?",
+      "explication": "En anglais, l'adjectif se place toujours avant le nom, contrairement au français. On dit donc « a small house », jamais « a house small ».",
+      "notion": "ordre adjectif nom",
+      "type": "qcm",
+      "options": [
+        "small a house",
+        "a house small",
+        "a small house",
+        "a house's small"
+      ],
+      "reponse": 2,
+      "id": 1
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "explication": "L'adjectif se place devant le nom (« black cats ») et il reste invariable même avec un nom au pluriel : on n'ajoute jamais de -s à l'adjectif.",
+      "notion": "invariabilité adjectif",
+      "type": "qcm",
+      "options": [
+        "She has two cats black",
+        "She has two black cats",
+        "She has two blacks cats",
+        "She has two cats blacks"
+      ],
+      "reponse": 1,
+      "id": 2
+    },
+    {
+      "question": "Remets dans l'ordre : beautiful / a / garden / have / they",
+      "explication": "La structure correcte est sujet + verbe + déterminant + adjectif + nom, donc « They have a beautiful garden ».",
+      "notion": "ordre des mots",
+      "type": "qcm",
+      "options": [
+        "They have a beautiful garden",
+        "They have a garden beautiful",
+        "Beautiful they have a garden",
+        "They a beautiful garden have"
+      ],
+      "reponse": 0,
+      "id": 3
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "explication": "Quand l'adjectif suit le verbe « to be », il se place juste après le verbe : « The book is interesting ». On ne met pas de déterminant devant un adjectif seul après « to be ».",
+      "notion": "adjectif après to be",
+      "type": "qcm",
+      "options": [
+        "The book interesting is",
+        "The interesting book is",
+        "The book is interesting",
+        "The book is an interesting"
+      ],
+      "reponse": 2,
+      "id": 4
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "explication": "L'adjectif anglais ne prend jamais de -s, même si le sujet est au pluriel : on dit « My sisters are tall ».",
+      "notion": "invariabilité adjectif",
+      "type": "qcm",
+      "options": [
+        "My sister are talls",
+        "My sisters is tall",
+        "My sisters are talls",
+        "My sisters are tall"
+      ],
+      "reponse": 3,
+      "id": 5
+    },
+    {
+      "question": "Quelle phrase respecte l'ordre habituel des adjectifs (taille puis couleur) ?",
+      "explication": "Quand on utilise deux adjectifs devant un nom, l'adjectif de taille se place avant l'adjectif de couleur : « a big blue bag ».",
+      "notion": "ordre de plusieurs adjectifs",
+      "type": "qcm",
+      "options": [
+        "a bag big blue",
+        "a blue big bag",
+        "a big bag blue",
+        "a big blue bag"
+      ],
+      "reponse": 3,
+      "id": 6
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "explication": "L'adjectif se place avant le nom, et quand il y a deux adjectifs, l'adjectif d'opinion ou d'âge (new) vient avant la couleur (yellow). De plus, l'adjectif « new » ne prend jamais de -s.",
+      "notion": "ordre et invariabilité",
+      "type": "qcm",
+      "options": [
+        "He has a news yellow bike",
+        "He has a new yellow bike",
+        "He has a bike new yellow",
+        "He has a yellow new bike"
+      ],
+      "reponse": 1,
+      "id": 7
+    },
+    {
+      "question": "Dans la phrase « Marie et Paul jouent ensemble », quelle est la classe grammaticale du mot « et » ?",
+      "explication": "« Et » relie deux noms de même fonction : c'est une conjonction de coordination, comme « mais, ou, donc, or, ni, car ». Une préposition introduit plutôt un complément (à, de, pour, avec...).",
+      "notion": "conjonction de coordination",
+      "type": "qcm",
+      "options": [
+        "Un pronom",
+        "Une conjonction de coordination",
+        "Une préposition",
+        "Un adverbe"
+      ],
+      "reponse": 1,
+      "etiquette": "Rattrapage · Français",
+      "rattrapage": {
+        "date": "2026-09-07",
+        "id": 5
+      },
+      "id": 8
+    },
+    {
+      "question": "Indique la classe grammaticale du mot en majuscules : « Donne-LEUR ce livre. »",
+      "explication": "Ici, « leur » remplace des personnes déjà citées (à eux) et reste invariable : c'est un pronom personnel. Attention à ne pas le confondre avec le déterminant possessif « leurs » qui, lui, accompagne un nom et prend un s au pluriel.",
+      "notion": "pronom personnel leur",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "pronom",
+        "pronom personnel",
+        "un pronom",
+        "un pronom personnel"
+      ],
+      "etiquette": "Rattrapage · Français",
+      "rattrapage": {
+        "date": "2026-09-07",
+        "id": 8
+      },
+      "id": 9
+    },
+    {
+      "question": "Complète la phrase avec l'adjectif correct : The dress is ___. (rouge)",
+      "explication": "L'adjectif de couleur « rouge » se traduit par « red » et reste invariable, qu'il soit après « to be » ou devant un nom.",
+      "notion": "vocabulaire adjectif couleur",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "red"
+      ],
+      "id": 10
+    }
+  ]
+}

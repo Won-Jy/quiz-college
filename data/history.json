@@ -2022,5 +2022,35 @@
       "problème deux étapes",
       "orthographe verbe -es"
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "matiere": "anglais",
+    "niveau": "6eme",
+    "chapitre": "Les adjectifs et l'ordre des mots",
+    "notions": [
+      "ordre adjectif nom",
+      "invariabilité adjectif",
+      "ordre des mots",
+      "adjectif après to be",
+      "invariabilité adjectif",
+      "ordre de plusieurs adjectifs",
+      "ordre et invariabilité",
+      "vocabulaire adjectif couleur"
+    ],
+    "rattrapages": [
+      {
+        "date": "2026-09-07",
+        "id": 5
+      },
+      {
+        "date": "2026-09-07",
+        "id": 8
+      }
+    ],
+    "notions_renfort": [
+      "conjonction de coordination",
+      "pronom personnel leur"
+    ]
   }
 ]
