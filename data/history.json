@@ -2052,5 +2052,35 @@
       "conjonction de coordination",
       "pronom personnel leur"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "matiere": "maths",
+    "niveau": "6eme",
+    "chapitre": "Unites de longueur, de masse et de duree",
+    "notions": [
+      "conversion longueur",
+      "conversion masse",
+      "conversion durée",
+      "choix unité masse",
+      "conversion durée",
+      "conversion masse",
+      "addition durées",
+      "conversion durée"
+    ],
+    "rattrapages": [
+      {
+        "date": "2026-09-09",
+        "id": 6
+      },
+      {
+        "date": "2026-09-09",
+        "id": 7
+      }
+    ],
+    "notions_renfort": [
+      "soustraction avec entier",
+      "problème monnaie"
+    ]
   }
 ]

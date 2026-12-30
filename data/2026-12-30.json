@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-30",
+  "matiere": "maths",
+  "matiere_affichee": "Mathématiques",
+  "niveau": "6eme",
+  "niveau_affiche": "6ème",
+  "chapitre": "Unites de longueur, de masse et de duree",
+  "vacances": "Noel",
+  "genere_le": "2026-12-30T21:39:41+01:00",
+  "questions": [
+    {
+      "question": "Combien y a-t-il de centimètres dans 3 mètres ?",
+      "explication": "Pour passer des mètres aux centimètres, tu multiplies par 100 car 1 mètre vaut 100 centimètres. Donc 3 x 100 = 300 cm.",
+      "notion": "conversion longueur",
+      "type": "qcm",
+      "options": [
+        "0,3",
+        "300",
+        "30",
+        "3000"
+      ],
+      "reponse": 1,
+      "id": 1
+    },
+    {
+      "question": "Combien de grammes y a-t-il dans 2,5 kg ?",
+      "explication": "1 kg vaut 1000 g, donc tu multiplies 2,5 par 1000, ce qui donne 2500 g. Attention à ne pas multiplier seulement par 10 ou 100.",
+      "notion": "conversion masse",
+      "type": "qcm",
+      "options": [
+        "2500",
+        "250",
+        "25",
+        "25000"
+      ],
+      "reponse": 0,
+      "id": 2
+    },
+    {
+      "question": "Combien de minutes y a-t-il dans 2 heures 15 minutes ?",
+      "explication": "2 heures correspondent à 120 minutes, auxquelles tu ajoutes les 15 minutes, ce qui fait 135 minutes. Tu ne peux pas simplement coller les deux nombres comme 215.",
+      "notion": "conversion durée",
+      "type": "qcm",
+      "options": [
+        "150",
+        "215",
+        "125",
+        "135"
+      ],
+      "reponse": 3,
+      "id": 3
+    },
+    {
+      "question": "Quelle unité est la plus adaptée pour exprimer la masse d'un éléphant ?",
+      "explication": "Un éléphant pèse plusieurs milliers de kilogrammes, donc la tonne (1000 kg) est l'unité la plus pratique pour l'exprimer. Le kilogramme donnerait un nombre trop grand à écrire.",
+      "notion": "choix unité masse",
+      "type": "qcm",
+      "options": [
+        "le milligramme",
+        "le gramme",
+        "la tonne",
+        "le kilogramme"
+      ],
+      "reponse": 2,
+      "id": 4
+    },
+    {
+      "question": "Combien de secondes y a-t-il dans 3 minutes ?",
+      "explication": "1 minute contient 60 secondes, donc pour 3 minutes tu calcules 3 x 60 = 180 secondes. Ne confonds pas avec une conversion par 10 ou par 100.",
+      "notion": "conversion durée",
+      "type": "qcm",
+      "options": [
+        "180",
+        "300",
+        "3000",
+        "30"
+      ],
+      "reponse": 0,
+      "id": 5
+    },
+    {
+      "question": "Convertir 1250 g en kg.",
+      "explication": "Pour passer des grammes aux kilogrammes, tu divises par 1000, donc 1250 / 1000 = 1,25 kg. Fais bien attention à placer la virgule au bon endroit.",
+      "notion": "conversion masse",
+      "type": "qcm",
+      "options": [
+        "12,5 kg",
+        "1,25 kg",
+        "125 kg",
+        "0,125 kg"
+      ],
+      "reponse": 1,
+      "id": 6
+    },
+    {
+      "question": "Un film commence à 14h50 et dure 1h30. À quelle heure se termine-t-il ?",
+      "explication": "14h50 plus 1 heure donne 15h50, puis il reste 30 minutes à ajouter : 50 + 30 = 80 minutes, soit 1h20 de plus, donc le film se termine à 16h20. Quand les minutes dépassent 60, il faut les transformer en heures supplémentaires.",
+      "notion": "addition durées",
+      "type": "qcm",
+      "options": [
+        "16h20",
+        "15h20",
+        "16h10",
+        "15h80"
+      ],
+      "reponse": 0,
+      "id": 7
+    },
+    {
+      "question": "Calcule : 5 - 2,3",
+      "explication": "Écris 5 comme 5,0 pour aligner les virgules : tu empruntes une unité pour faire 10 dixièmes - 3 dixièmes = 7, puis 4-2=2 unités, donc 2,7. Un nombre entier a toujours des dixièmes égaux à zéro.",
+      "notion": "soustraction avec entier",
+      "type": "qcm",
+      "options": [
+        "4,7",
+        "2,3",
+        "3,7",
+        "2,7"
+      ],
+      "reponse": 3,
+      "etiquette": "Rattrapage · Mathématiques",
+      "rattrapage": {
+        "date": "2026-09-09",
+        "id": 6
+      },
+      "id": 8
+    },
+    {
+      "question": "Un jouet coûte 12,50 euros. Tom paie avec un billet de 20 euros. Combien la caissière lui rend-elle ?",
+      "explication": "Il faut calculer 20 - 12,50 en écrivant 20 comme 20,00 pour aligner les virgules, ce qui donne 7,50 euros. Pense bien à emprunter sur les unités quand les dixièmes ou centièmes du haut sont plus petits.",
+      "notion": "problème monnaie",
+      "type": "qcm",
+      "options": [
+        "7,00 euros",
+        "7,50 euros",
+        "8,50 euros",
+        "12,50 euros"
+      ],
+      "reponse": 1,
+      "etiquette": "Rattrapage · Mathématiques",
+      "rattrapage": {
+        "date": "2026-09-09",
+        "id": 7
+      },
+      "id": 9
+    },
+    {
+      "question": "Un trajet en train dure 1 heure 45 minutes. Exprime cette durée en minutes. Donne uniquement le nombre.",
+      "explication": "1 heure vaut 60 minutes, auxquelles tu ajoutes les 45 minutes du trajet : 60 + 45 = 105 minutes.",
+      "notion": "conversion durée",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "105"
+      ],
+      "id": 10
+    }
+  ]
+}
