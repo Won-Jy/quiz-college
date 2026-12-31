@@ -2082,5 +2082,35 @@
       "soustraction avec entier",
       "problème monnaie"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "matiere": "francais",
+    "niveau": "6eme",
+    "chapitre": "Le groupe nominal et ses expansions",
+    "notions": [
+      "nom noyau GN",
+      "expansion adjectif",
+      "complément du nom",
+      "proposition relative",
+      "épithète ou attribut",
+      "expansions multiples",
+      "épithète détachée",
+      "accord adjectif épithète"
+    ],
+    "rattrapages": [
+      {
+        "date": "2026-09-09",
+        "id": 8
+      },
+      {
+        "date": "2026-09-11",
+        "id": 4
+      }
+    ],
+    "notions_renfort": [
+      "problème deux étapes",
+      "orthographe verbe -es"
+    ]
   }
 ]

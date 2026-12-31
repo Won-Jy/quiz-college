@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-31",
+  "matiere": "francais",
+  "matiere_affichee": "Français",
+  "niveau": "6eme",
+  "niveau_affiche": "6ème",
+  "chapitre": "Le groupe nominal et ses expansions",
+  "vacances": "Noel",
+  "genere_le": "2026-12-31T21:52:17+01:00",
+  "questions": [
+    {
+      "question": "Dans le groupe nominal « une jolie maison bleue », quel est le nom noyau ?",
+      "explication": "Le nom noyau est le mot central du groupe nominal, celui autour duquel s'organisent les autres mots. Ici, c'est « maison » que les adjectifs « jolie » et « bleue » viennent préciser.",
+      "notion": "nom noyau GN",
+      "type": "qcm",
+      "options": [
+        "bleue",
+        "jolie",
+        "une",
+        "maison"
+      ],
+      "reponse": 3,
+      "id": 1
+    },
+    {
+      "question": "Dans la phrase « Le chat noir dort sur le tapis », quelle est l'expansion du nom « chat » ?",
+      "explication": "L'adjectif « noir » apporte une précision sur le nom « chat », c'est donc son expansion. « Dort » est le verbe et « sur le tapis » complète le verbe, pas le nom.",
+      "notion": "expansion adjectif",
+      "type": "qcm",
+      "options": [
+        "dort",
+        "noir",
+        "le",
+        "sur le tapis"
+      ],
+      "reponse": 1,
+      "id": 2
+    },
+    {
+      "question": "Dans le groupe nominal « la maison de mes grands-parents », quelle est la nature de l'expansion « de mes grands-parents » ?",
+      "explication": "Un groupe nominal précédé d'une préposition (ici « de ») qui complète un nom s'appelle un complément du nom. Il n'y a ni adjectif ni verbe conjugué ici, donc ce n'est ni une épithète ni une relative.",
+      "notion": "complément du nom",
+      "type": "qcm",
+      "options": [
+        "un attribut du sujet",
+        "un adjectif épithète",
+        "un complément du nom",
+        "une proposition subordonnée relative"
+      ],
+      "reponse": 2,
+      "id": 3
+    },
+    {
+      "question": "Dans la phrase « J'ai vu le film que tu m'as conseillé », quelle est l'expansion du nom « film » ?",
+      "explication": "« Que tu m'as conseillé » est une proposition subordonnée relative introduite par « que » : elle contient un verbe conjugué et complète le nom « film ». Ce n'est pas un simple adjectif.",
+      "notion": "proposition relative",
+      "type": "qcm",
+      "options": [
+        "conseillé",
+        "que tu m'as conseillé",
+        "j'ai vu",
+        "le"
+      ],
+      "reponse": 1,
+      "id": 4
+    },
+    {
+      "question": "Dans la phrase « Ce gâteau est délicieux », quelle est la fonction de l'adjectif « délicieux » ?",
+      "explication": "L'adjectif « délicieux » est relié au nom « gâteau » par le verbe d'état « être », il est donc attribut du sujet et non épithète. L'épithète serait collée directement au nom, sans verbe d'état.",
+      "notion": "épithète ou attribut",
+      "type": "qcm",
+      "options": [
+        "complément du nom",
+        "attribut du sujet",
+        "épithète détachée",
+        "épithète du nom"
+      ],
+      "reponse": 1,
+      "id": 5
+    },
+    {
+      "question": "Quel groupe nominal contient deux expansions du nom ?",
+      "explication": "Dans « le petit chien de mon voisin », le nom « chien » est précisé deux fois : par l'adjectif épithète « petit » et par le complément du nom « de mon voisin ». Les autres groupes n'ont qu'une seule expansion ou aucune.",
+      "notion": "expansions multiples",
+      "type": "qcm",
+      "options": [
+        "la voiture rouge",
+        "une maison",
+        "le petit chien de mon voisin",
+        "des fleurs"
+      ],
+      "reponse": 2,
+      "id": 6
+    },
+    {
+      "question": "Dans la phrase « Fatigué, l'enfant s'endort », quelle est la fonction de l'adjectif « fatigué » ?",
+      "explication": "L'adjectif « fatigué » est séparé du nom « enfant » par une virgule : il est donc épithète détachée (ou apposée), et non collé directement au nom comme une épithète liée.",
+      "notion": "épithète détachée",
+      "type": "qcm",
+      "options": [
+        "épithète liée",
+        "épithète détachée",
+        "attribut du sujet",
+        "complément du nom"
+      ],
+      "reponse": 1,
+      "id": 7
+    },
+    {
+      "question": "Léa achète un cahier à 2,35 euros et un stylo à 1,80 euros. Elle paie avec un billet de 10 euros. Quelle somme, en euros, lui rend-on ? (réponds uniquement par le nombre)",
+      "explication": "On additionne d'abord les achats : 2,35 + 1,80 = 4,15 euros, puis on soustrait ce total à 10 euros : 10 - 4,15 = 5,85 euros. Il faut bien enchaîner une addition puis une soustraction en alignant les virgules à chaque étape.",
+      "notion": "problème deux étapes",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "5,85",
+        "5.85"
+      ],
+      "etiquette": "Rattrapage · Mathématiques",
+      "rattrapage": {
+        "date": "2026-09-09",
+        "id": 8
+      },
+      "id": 8
+    },
+    {
+      "question": "Complète : She ___ (watch) TV in the evening.",
+      "explication": "Les verbes qui se terminent par -ch, -sh, -ss, -x ou -o prennent -es à la 3e personne du singulier.",
+      "notion": "orthographe verbe -es",
+      "type": "qcm",
+      "options": [
+        "watchies",
+        "watches",
+        "watchs",
+        "watch"
+      ],
+      "reponse": 1,
+      "etiquette": "Rattrapage · Anglais",
+      "rattrapage": {
+        "date": "2026-09-11",
+        "id": 4
+      },
+      "id": 9
+    },
+    {
+      "question": "Accorde l'adjectif entre parenthèses : des fleurs (joli).",
+      "explication": "L'adjectif épithète s'accorde en genre et en nombre avec le nom noyau qu'il accompagne. « Fleurs » est féminin pluriel, donc l'adjectif devient « jolies ».",
+      "notion": "accord adjectif épithète",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "jolies"
+      ],
+      "id": 10
+    }
+  ]
+}
