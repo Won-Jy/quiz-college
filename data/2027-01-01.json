@@ -1,0 +1,157 @@
+{
+  "date": "2027-01-01",
+  "matiere": "anglais",
+  "matiere_affichee": "Anglais",
+  "niveau": "6eme",
+  "niveau_affiche": "6ème",
+  "chapitre": "Vocabulaire : la famille",
+  "vacances": "Noel",
+  "genere_le": "2027-01-01T22:15:22+01:00",
+  "questions": [
+    {
+      "question": "Comment dit-on « la mère » en anglais ?",
+      "explication": "« Mother » signifie « la mère ». C'est un mot de base du vocabulaire de la famille à connaître par cœur.",
+      "notion": "vocabulaire famille",
+      "type": "qcm",
+      "options": [
+        "aunt",
+        "father",
+        "mother",
+        "sister"
+      ],
+      "reponse": 2,
+      "id": 1
+    },
+    {
+      "question": "My father's wife is my ___.",
+      "explication": "La femme de mon père est ma mère, donc « mother ». Attention à ne pas confondre avec « grandmother » qui désigne la grand-mère.",
+      "notion": "vocabulaire famille",
+      "type": "qcm",
+      "options": [
+        "grandmother",
+        "sister",
+        "mother",
+        "aunt"
+      ],
+      "reponse": 2,
+      "id": 2
+    },
+    {
+      "question": "My mother's father is my ___.",
+      "explication": "Le père de ma mère est mon grand-père, soit « grandfather ». On ajoute « grand » devant « father » ou « mother » pour la génération précédente.",
+      "notion": "vocabulaire famille",
+      "type": "qcm",
+      "options": [
+        "grandmother",
+        "father",
+        "grandfather",
+        "uncle"
+      ],
+      "reponse": 2,
+      "id": 3
+    },
+    {
+      "question": "The sister of my mother is my ___.",
+      "explication": "La sœur de ma mère est ma tante, donc « aunt ». Ne confonds pas avec « cousin » qui est l'enfant de la tante ou de l'oncle.",
+      "notion": "vocabulaire famille",
+      "type": "qcm",
+      "options": [
+        "aunt",
+        "grandmother",
+        "sister",
+        "cousin"
+      ],
+      "reponse": 0,
+      "id": 4
+    },
+    {
+      "question": "My brother's son is my ___.",
+      "explication": "Le fils de mon frère est mon neveu, soit « nephew ». « Niece » désigne une nièce, donc une fille.",
+      "notion": "vocabulaire famille",
+      "type": "qcm",
+      "options": [
+        "nephew",
+        "cousin",
+        "niece",
+        "son"
+      ],
+      "reponse": 0,
+      "id": 5
+    },
+    {
+      "question": "The son of my uncle is my ___.",
+      "explication": "Le fils de mon oncle est mon cousin, donc « cousin ». Ce mot est le même pour un garçon ou une fille en anglais.",
+      "notion": "vocabulaire famille",
+      "type": "qcm",
+      "options": [
+        "cousin",
+        "brother",
+        "nephew",
+        "uncle"
+      ],
+      "reponse": 0,
+      "id": 6
+    },
+    {
+      "question": "Tom is the brother of my father. Tom is my ___.",
+      "explication": "Le frère de mon père est mon oncle, donc « uncle ». Il faut bien repérer le lien de parenté décrit dans la phrase avant de répondre.",
+      "notion": "lien de parenté",
+      "type": "qcm",
+      "options": [
+        "uncle",
+        "nephew",
+        "cousin",
+        "grandfather"
+      ],
+      "reponse": 0,
+      "id": 7
+    },
+    {
+      "question": "Dans la phrase « Marie et Paul jouent ensemble », quelle est la classe grammaticale du mot « et » ?",
+      "explication": "« Et » relie deux noms de même fonction : c'est une conjonction de coordination, comme « mais, ou, donc, or, ni, car ». Une préposition introduit plutôt un complément (à, de, pour, avec...).",
+      "notion": "conjonction de coordination",
+      "type": "qcm",
+      "options": [
+        "Une préposition",
+        "Une conjonction de coordination",
+        "Un pronom",
+        "Un adverbe"
+      ],
+      "reponse": 1,
+      "etiquette": "Rattrapage · Français",
+      "rattrapage": {
+        "date": "2026-09-07",
+        "id": 5
+      },
+      "id": 8
+    },
+    {
+      "question": "Indique la classe grammaticale du mot en majuscules : « Donne-LEUR ce livre. »",
+      "explication": "Ici, « leur » remplace des personnes déjà citées (à eux) et reste invariable : c'est un pronom personnel. Attention à ne pas le confondre avec le déterminant possessif « leurs » qui, lui, accompagne un nom et prend un s au pluriel.",
+      "notion": "pronom personnel leur",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "pronom",
+        "pronom personnel",
+        "un pronom",
+        "un pronom personnel"
+      ],
+      "etiquette": "Rattrapage · Français",
+      "rattrapage": {
+        "date": "2026-09-07",
+        "id": 8
+      },
+      "id": 9
+    },
+    {
+      "question": "Complète : My sister's daughter is my ___.",
+      "explication": "La fille de ma sœur est ma nièce, soit « niece » en anglais. Attention à l'orthographe avec le « ie » après le « n ».",
+      "notion": "vocabulaire famille",
+      "type": "saisie",
+      "reponses_acceptees": [
+        "niece"
+      ],
+      "id": 10
+    }
+  ]
+}

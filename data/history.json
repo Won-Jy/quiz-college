@@ -2112,5 +2112,35 @@
       "problème deux étapes",
       "orthographe verbe -es"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "matiere": "anglais",
+    "niveau": "6eme",
+    "chapitre": "Vocabulaire : la famille",
+    "notions": [
+      "vocabulaire famille",
+      "vocabulaire famille",
+      "vocabulaire famille",
+      "vocabulaire famille",
+      "vocabulaire famille",
+      "vocabulaire famille",
+      "lien de parenté",
+      "vocabulaire famille"
+    ],
+    "rattrapages": [
+      {
+        "date": "2026-09-07",
+        "id": 5
+      },
+      {
+        "date": "2026-09-07",
+        "id": 8
+      }
+    ],
+    "notions_renfort": [
+      "conjonction de coordination",
+      "pronom personnel leur"
+    ]
   }
 ]
